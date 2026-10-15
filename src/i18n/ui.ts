@@ -30,14 +30,14 @@ export const ui = {
     hero_subtitle: 'Tuklasin ang yaman ng kultura at kalikasan ng Cordillera',
     hero_cta_explore: 'Simulan ang Paglilibot',
     hero_cta_map: 'Tingnan sa Mapa',
-    hero_rating: '4.5 (8,354 na review)',
+    hero_rating: '4.5 (8,370 na review)',
     hero_location: 'Leonard Wood Road, Baguio City',
     // Reviews & sources
     reviews_section: 'Mga Review mula sa Google Maps',
     reviews_source_line:
-      'Rating at bilang ng review na nakasabay sa mga review ng gumagamit ng Google Maps (Google Maps) · Setyembre 2026 · Tingnan ang lahat ng review sa Google Maps↗',
+      'Rating at bilang ng review na nakasabay sa aggregate rating ng Google Maps (Google Maps) · Oktubre 2026 · Tingnan ang lahat ng review sa Google Maps↗',
     reviews_note:
-      'Nakasabay sa mga review ng gumagamit ng Google Maps, petsa ng pag-sync: Setyembre 2026; ang karapatang-ari ay nananatili sa orihinal na may-akda at sa Google Maps.',
+      'Nakasabay sa aggregate rating ng Google Maps, petsa ng pag-sync: Oktubre 2026; ang karapatang-ari ay nananatili sa orihinal na may-akda at sa Google Maps.',
     reviews_cta: 'Tingnan ang lahat ng review sa Google Maps',
     reviews_from: 'Mula sa Google Maps',
     sources_section: 'Mga Pinagmumulan ng Impormasyon',
@@ -120,14 +120,14 @@ export const ui = {
     hero_subtitle: 'Discover the cultural and natural wealth of the Cordillera',
     hero_cta_explore: 'Start Exploring',
     hero_cta_map: 'View on Map',
-    hero_rating: '4.5 (8,354 reviews)',
+    hero_rating: '4.5 (8,370 reviews)',
     hero_location: 'Leonard Wood Road, Baguio City',
     // Reviews & sources
     reviews_section: 'Google Maps Reviews',
     reviews_source_line:
-      'Rating and review count synced from Google Maps (Google Maps) user reviews · September 2026 · View all Google Maps reviews↗',
+      'Rating and review count synced from the Google Maps (Google Maps) aggregate rating · October 2026 · View all Google Maps reviews↗',
     reviews_note:
-      'Synced from Google Maps user reviews, synced September 2026; copyright belongs to the original authors and Google Maps.',
+      'Synced from the Google Maps aggregate rating, synced October 2026; copyright belongs to the original authors and Google Maps.',
     reviews_cta: 'View all reviews on Google Maps',
     reviews_from: 'From Google Maps',
     sources_section: 'Sources & References',

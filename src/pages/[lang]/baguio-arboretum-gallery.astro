@@ -1,0 +1,132 @@
+---
+import { SITE, ENTITY, type FaqItem } from '../../consts';
+import { getLangFromUrl, type Lang } from '../../i18n/ui';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+export function getStaticPaths() {
+  return [
+    { params: { lang: 'tl' } },
+    { params: { lang: 'en' } },
+  ];
+}
+
+const { lang } = Astro.params as { lang: string };
+const currentLang = lang as Lang;
+
+const enContent = {
+  title: 'Baguio Arboretum Gallery 2026: Opening Date, Entrance & Connection',
+  description:
+    'The Baguio Arboretum Gallery is a new forest-trail and plant-display attraction beside the Botanical Garden. Opening October 19, 2026 — how it connects, entrance fees, and how to get there.',
+  ogDescription:
+    'A nearby Baguio attraction on Leonard Wood Road with forest trails, plant displays and bird content — opening October 19, 2026. Connection, entrance fees and directions.',
+  h1: 'Baguio Arboretum Gallery',
+  subheading: 'A new forest attraction next to the Botanical Garden',
+  intro:
+    'The Baguio Arboretum Gallery is a new attraction on Leonard Wood Road, directly beside the Baguio Botanical Garden. It features forest trails, plant displays, and bird-related content, and is designed to connect with a visit to the Botanical Garden.',
+  openingHeading: 'Opening date',
+  openingBody:
+    'As publicly announced, the Baguio Arboretum Gallery is scheduled to open to the public on October 19, 2026. Because this guide was prepared before that date, please confirm with the Baguio City Tourism Office or on-site that it is open before planning your visit.',
+  feeHeading: 'Entrance fee & connection',
+  feeBody:
+    'The Arboretum Gallery sits right next to the Botanical Garden on Leonard Wood Road, so the two are easy to combine in one visit. The same 2026 Botanical Garden entrance fees apply (₱110 for non-resident adults, ₱55 for Baguio resident adults, ₱27.50 for non-resident children 12 and below, free for children 3 and below). Bring cash and confirm the current rate at the gate.',
+  gettingHeading: 'How to get there',
+  gettingBody:
+    'From the Botanical Garden entrance on Leonard Wood Road, the Arboretum Gallery is a short walk away. Coming from Baguio city centre (Burnham Park / Session Road), take a taxi or ride-hailing car (5–10 minutes) or a jeepney bound for Wright Park / The Mansion, which passes Leonard Wood Road. Walking from Session Road takes roughly 20–25 minutes uphill.',
+  backLabel: 'Back to the Botanical Garden guide',
+  relatedHeading: 'Also on Leonard Wood Road',
+};
+
+const filContent = {
+  title: 'Baguio Arboretum Gallery 2026: Petsa ng Pagbukas, Bayad at Koneksyon',
+  description:
+    'Ang Baguio Arboretum Gallery ay isang bagong atraksyon na may forest trails at plant displays sa tabi ng Botanical Garden. Magbubukas Oktubre 19, 2026 — koneksyon, bayad, at paano pumunta.',
+  ogDescription:
+    'Isang kalapit na atraksyon sa Baguio sa Leonard Wood Road na may forest trails, plant displays at bird content — magbubukas Oktubre 19, 2026. Koneksyon, bayad, at direksyon.',
+  h1: 'Baguio Arboretum Gallery',
+  subheading: 'Isang bagong forest attraction sa tabi ng Botanical Garden',
+  intro:
+    'Ang Baguio Arboretum Gallery ay isang bagong atraksyon sa Leonard Wood Road, direktang nasa tabi ng Baguio Botanical Garden. Nagtatampok ito ng forest trails, plant displays, at bird-related content, at idinisenyo upang ikonekta sa pagbisita sa Botanical Garden.',
+  openingHeading: 'Petsa ng pagbukas',
+  openingBody:
+    'Ayon sa anunsyo, ang Baguio Arboretum Gallery ay nakatakdang magbukas sa publiko sa Oktubre 19, 2026. Dahil ang gabay na ito ay inihanda bago ang petsang iyon, mangyaring kumpirmahin sa Baguio City Tourism Office o sa site kung ito ay bukas bago iplano ang iyong pagbisita.',
+  feeHeading: 'Bayad sa pagpasok at koneksyon',
+  feeBody:
+    'Ang Arboretum Gallery ay nasa tabi ng Botanical Garden sa Leonard Wood Road, kaya madaling pagsamahin ang dalawa sa isang pagbisita. Ang parehong bayad para 2026 ng Botanical Garden ang ipinapakita (₱110 para sa mga matatandang non-resident, ₱55 para sa mga residente ng Baguio, ₱27.50 para sa mga batang non-resident na 12 pababa, libre ang mga batang 3 pababa). Magdala ng cash at kumpirmahin ang kasalukuyang rate sa gate.',
+  gettingHeading: 'Paano pumunta',
+  gettingBody:
+    'Mula sa entrance ng Botanical Garden sa Leonard Wood Road, ang Arboretum Gallery ay maikling lakarin lamang. Mula sa sentro ng Baguio (Burnham Park / Session Road), sumakay ng taxi o ride-hailing (5–10 minuto) o jeepney papuntang Wright Park / The Mansion, na dumadaan sa Leonard Wood Road. Ang paglakad mula Session Road ay humigit-kumulang 20–25 minuto paakyat.',
+  backLabel: 'Bumalik sa gabay ng Botanical Garden',
+  relatedHeading: 'Nasa Leonard Wood Road din',
+};
+
+const content = currentLang === 'en' ? enContent : filContent;
+const isEn = currentLang === 'en';
+
+const faqs: FaqItem[] = [
+  {
+    qEn: 'What is the Baguio Arboretum Gallery?',
+    qFil: 'Ano ang Baguio Arboretum Gallery?',
+    aEn: 'It is a new attraction on Leonard Wood Road beside the Baguio Botanical Garden, with forest trails, plant displays, and bird-related content. It is a separate site that connects well with a Botanical Garden visit.',
+    aFil: 'Ito ay isang bagong atraksyon sa Leonard Wood Road sa tabi ng Baguio Botanical Garden, na may forest trails, plant displays, at bird-related content. Ito ay hiwalay na lugar na mabuting iugnay sa pagbisita sa Botanical Garden.',
+  },
+  {
+    qEn: 'When does the Baguio Arboretum Gallery open?',
+    qFil: 'Kailan magbubukas ang Baguio Arboretum Gallery?',
+    aEn: 'It is scheduled to open to the public on October 19, 2026, as publicly announced. Confirm its actual status at the gate before visiting, since this guide was written beforehand.',
+    aFil: 'Ito ay nakatakdang magbukas sa publiko sa Oktubre 19, 2026, ayon sa anunsyo. Kumpirmahin ang aktwal na status nito sa gate bago pumunta, dahil ang gabay na ito ay isinulat nang maaga.',
+  },
+  {
+    qEn: 'How is the Arboretum Gallery connected to the Botanical Garden?',
+    qFil: 'Paano ikinokonekta ang Arboretum Gallery sa Botanical Garden?',
+    aEn: 'They sit next to each other on Leonard Wood Road, so visitors can combine both in a single trip. The same 2026 Botanical Garden entrance fees apply.',
+    aFil: 'Magkatabi sila sa Leonard Wood Road, kaya maaaring pagsamahin ang dalawa sa iisang biyahe. Ang parehong bayad para 2026 ng Botanical Garden ang ipinapakita.',
+  },
+];
+---
+
+<BaseLayout
+  title={content.title}
+  description={content.description}
+  ogDescription={content.ogDescription}
+  lang={currentLang}
+  faqs={faqs}
+>
+  <div class="section-padding">
+    <div class="container-page max-w-3xl">
+      <nav aria-label="Breadcrumb" class="mb-8 text-xs text-cold-500">
+        <a href={`/${currentLang}/`} class="hover:text-pine-700 transition-colors">{isEn ? 'Home' : 'Home'}</a>
+        <span class="mx-1.5" aria-hidden="true">/</span>
+        <span class="font-semibold text-pine-800">{content.h1}</span>
+      </nav>
+
+      <span class="badge bg-pine-50 text-pine-700 border border-pine-200 mb-4">
+        {isEn ? '🌳 Nearby Attraction' : '🌳 Kalapit na Atraksyon'}
+      </span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-pine-950 tracking-tight">{content.h1}</h1>
+      <p class="text-cold-600 mt-3 leading-relaxed">{content.subheading}</p>
+      <p class="text-cold-600 mt-4 leading-relaxed">{content.intro}</p>
+
+      <div class="mt-10 space-y-8">
+        <div class="card p-6">
+          <h2 class="text-lg font-bold text-pine-950 mb-2">{content.openingHeading}</h2>
+          <p class="text-sm text-cold-600 leading-relaxed">{content.openingBody}</p>
+        </div>
+        <div class="card p-6">
+          <h2 class="text-lg font-bold text-pine-950 mb-2">{content.feeHeading}</h2>
+          <p class="text-sm text-cold-600 leading-relaxed">{content.feeBody}</p>
+        </div>
+        <div class="card p-6">
+          <h2 class="text-lg font-bold text-pine-950 mb-2">{content.gettingHeading}</h2>
+          <p class="text-sm text-cold-600 leading-relaxed">{content.gettingBody}</p>
+        </div>
+      </div>
+
+      <div class="mt-12 pt-8 border-t border-cold-200">
+        <a href={`/${currentLang}/`} class="inline-flex items-center gap-2 text-sm font-semibold text-pine-700 hover:text-pine-900 transition-colors">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5m7-7l-7 7 7 7"/></svg>
+          {content.backLabel}
+        </a>
+      </div>
+    </div>
+  </div>
+</BaseLayout>

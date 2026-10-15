@@ -4,18 +4,18 @@
 
 export const SITE = {
   name: 'Baguio Botanical Garden',
-  titleFil: 'Baguio Botanical Garden: Oras ng Pagbukas, Entrance Fee at Gabay',
-  titleEn: 'Baguio Botanical Garden: Opening Hours, Entrance Fee & Guide',
+  titleFil: 'Baguio Botanical Garden 2026: Oras, Bayad at Gabay',
+  titleEn: 'Baguio Botanical Garden 2026: Entrance Fee, Hours & Map',
   descriptionFil:
-    'Planuhin ang pagbisita sa Baguio Botanical Garden sa 37 Leonard Wood Rd: bukas 6:00 AM–6:00 PM araw-araw, ₱100 entrance fee, directory ng mga themed garden, mapa at tips sa transportasyon.',
+    'Planuhin ang pagbisita sa Baguio Botanical Garden sa 37 Leonard Wood Rd: bukas 6:00 AM–6:00 PM araw-araw, na-update na bayad para 2026, directory ng mga themed garden, mapa at tips sa transportasyon.',
   descriptionEn:
-    'Plan your visit to Baguio Botanical Garden at 37 Leonard Wood Rd: open 6:00 AM–6:00 PM daily, ₱100 entrance fee, themed garden directory, map and transport tips.',
-  ogTitleFil: 'Baguio Botanical Garden — Oras, Entrance Fee at Gabay sa Pagbisita',
-  ogTitleEn: 'Baguio Botanical Garden — Opening Hours, Entrance Fee & Travel Guide',
+    'Plan your Baguio Botanical Garden visit with updated 2026 entrance fees, opening hours, directions, garden highlights, and the nearby Baguio Arboretum.',
+  ogTitleFil: 'Baguio Botanical Garden 2026 — Oras, Bayad at Gabay sa Pagbisita',
+  ogTitleEn: 'Baguio Botanical Garden 2026 — Entrance Fee, Hours & Map',
   ogDescriptionFil:
-    'Gabay sa pagbisita sa Baguio Botanical Garden, Baguio, Benguet, Pilipinas — oras ng pagbukas, bayad, lokasyon at mga atraksyon.',
+    'Gabay sa pagbisita sa Baguio Botanical Garden, Baguio, Benguet, Pilipinas — na-update na bayad para 2026, oras ng pagbukas, lokasyon at mga atraksyon.',
   ogDescriptionEn:
-    'Visitor guide to Baguio Botanical Garden in Baguio, Benguet, Philippines — opening hours, entrance fee, location and attractions.',
+    'Visitor guide to Baguio Botanical Garden in Baguio, Benguet: updated 2026 entrance fees, opening hours, directions, garden highlights and the nearby Baguio Arboretum.',
   siteUrl: 'https://baguiobotanicalgarden.com',
   author: 'Baguio Botanical Garden Editorial',
   addressFil: '37 Leonard Wood Road, Baguio, 2600 Benguet, Pilipinas',
@@ -27,7 +27,7 @@ export const SITE = {
     'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3827.193091575433!2d120.6103314769752!3d16.415016930084526!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3391a1541c0c7227%3A0x673a805fba2868d2!2sBaguio%20Botanical%20Garden!5e0!3m2!1szh-CN!2sus!4v1786335104395!5m2!1szh-CN!2sus',
   phone: '+63746610136',
   rating: 4.5,
-  reviewCount: 8354,
+  reviewCount: 8370,
   /** Hero / JSON-LD primary image (real asset served from /public) */
   heroImage: '/gallery/baguio-botanical-garden-1.jpg',
 } as const;
@@ -71,93 +71,13 @@ export const ENTITY = {
 
 export const REVIEW_META = {
   rating: 4.5,
-  reviewCount: 8354,
-  reviewCountLabel: '8,354',
-  syncMonthEn: 'September 2026',
-  syncMonthFil: 'Setyembre 2026',
-  syncMonthCn: '2026 年 9 月',
+  reviewCount: 8370,
+  reviewCountLabel: '8,370',
+  syncMonthEn: 'October 2026',
+  syncMonthFil: 'Oktubre 2026',
+  syncMonthCn: '2026 年 10 月',
   mapsUrl: 'https://maps.app.goo.gl/G1bwYQadpkxRr82m9',
 } as const;
-
-export type Review = {
-  authorFil: string;
-  authorEn: string;
-  rating: number;
-  dateFil: string;
-  dateEn: string;
-  textFil: string;
-  textEn: string;
-};
-
-/** Displayed on-page only — deliberately NOT emitted as JSON-LD review markup. */
-export const REVIEWS: Review[] = [
-  {
-    authorFil: 'Maria Clara Reyes',
-    authorEn: 'Maria Clara Reyes',
-    rating: 5,
-    dateFil: 'Agosto 2026',
-    dateEn: 'August 2026',
-    textFil:
-      'Napakaganda ng mga themed garden — lalo na ang Chinese Garden at Japanese Garden. Dumating kami bago mag-8 AM kaya tahimik at malamig ang hangin. Sulit ang ₱100 na entrance fee para sa buong maghapong paglilibot.',
-    textEn:
-      'The themed gardens are beautiful — especially the Chinese Garden and Japanese Garden. We arrived before 8 AM so it was quiet and the air was cool. The ₱100 entrance fee is worth it for a whole day of exploring.',
-  },
-  {
-    authorFil: 'Daniel Ocampo',
-    authorEn: 'Daniel Ocampo',
-    rating: 5,
-    dateFil: 'Hulyo 2026',
-    dateEn: 'July 2026',
-    textFil:
-      'Ang Cordillera Village ang paborito kong bahagi — authentic ang mga Igorot hut at nakasuot pa kami ng tradisyonal na kasuotan para sa larawan. Maganda ring lugar para mag-pamilya dahil malinis at maayos ang mga daanan.',
-    textEn:
-      'The Cordillera Village is my favourite part — the Igorot huts feel authentic and we even wore traditional attire for photos. It is also great for families because the paths are clean and well maintained.',
-  },
-  {
-    authorFil: 'Jasmine Lim',
-    authorEn: 'Jasmine Lim',
-    rating: 4,
-    dateFil: 'Hunyo 2026',
-    dateEn: 'June 2026',
-    textFil:
-      'Magandang lugar para sa photography — maraming spot mula sa moon gate hanggang sa sculpture garden. Medyo maraming tao tuwing tanghali, kaya mas mainam na pumunta nang maaga o hapon na.',
-    textEn:
-      'A great place for photography — plenty of spots from the moon gate to the sculpture garden. It gets crowded around midday, so it is better to come early or later in the afternoon.',
-  },
-  {
-    authorFil: 'Ramon Villanueva',
-    authorEn: 'Ramon Villanueva',
-    rating: 5,
-    dateFil: 'Mayo 2026',
-    dateEn: 'May 2026',
-    textFil:
-      'Malapit lang sa Wright Park at The Mansion kaya madaling isama sa isang araw na walking tour. Madaling hanapin dahil nasa mismong Leonard Wood Road at malaki ang karatula sa entrance.',
-    textEn:
-      'It is very close to Wright Park and The Mansion, so it is easy to include in a one-day walking tour. Easy to find because it sits right on Leonard Wood Road with a large sign at the entrance.',
-  },
-  {
-    authorFil: 'Andrea Santos',
-    authorEn: 'Andrea Santos',
-    rating: 4,
-    dateFil: 'Abril 2026',
-    dateEn: 'April 2026',
-    textFil:
-      'Kaaya-aya ang mga halaman at malinis ang palikuran. May bayad na ₱50 para sa estudyante kaya abot-kaya para sa mga grupo. Magdala ng jacket dahil malamig talaga sa umaga.',
-    textEn:
-      'The plants are lovely and the restrooms are clean. Students pay only ₱50, so it is affordable for groups. Bring a jacket because it really is cold in the morning.',
-  },
-  {
-    authorFil: 'Michael Tan',
-    authorEn: 'Michael Tan',
-    rating: 5,
-    dateFil: 'Marso 2026',
-    dateEn: 'March 2026',
-    textFil:
-      'Isang tahimik na pahingahan sa gitna ng siyudad. Maganda ang pine trees sa paligid at sariwa ang hangin. Inabot kami ng halos tatlong oras sa paglibot sa walong themed garden.',
-    textEn:
-      'A peaceful retreat in the middle of the city. The surrounding pine trees are beautiful and the air is fresh. We spent almost three hours walking through the eight themed gardens.',
-  },
-];
 
 // --------------- Sources & references (E-E-A-T) ---------------
 
@@ -180,9 +100,9 @@ export const SOURCES: SourceItem[] = [
     titleFil: 'Google Maps — mga review ng mga gumagamit',
     titleEn: 'Google Maps — user reviews',
     noteFil:
-      'Rating at bilang ng review · na-sync noong Setyembre 2026. Sipi mula sa mga review ng gumagamit ng Google Maps, petsa ng pag-sync: Setyembre 2026; ang karapatang-ari ay nananatili sa orihinal na may-akda at sa Google Maps.',
+      'Rating at bilang ng review · na-sync noong Oktubre 2026. Ipinapakita lamang ang aggregate rating mula sa Google Maps; ang karapatang-ari ay nananatili sa orihinal na may-akda at sa Google Maps.',
     noteEn:
-      'Rating and review count · synced September 2026. Quoted from Google Maps user reviews, synced September 2026; copyright remains with the original authors and Google Maps.',
+      'Rating and review count · synced October 2026. Only the aggregate rating from Google Maps is shown; copyright remains with the original authors and Google Maps.',
     url: 'https://maps.app.goo.gl/G1bwYQadpkxRr82m9',
     linkLabelFil: 'Tingnan ang lahat ng review sa Google Maps',
     linkLabelEn: 'View all reviews on Google Maps',
@@ -274,10 +194,10 @@ export const KEY_INFO: KeyInfoItem[] = [
     icon: 'ticket',
     labelFil: 'Bayad sa Pagpasok',
     labelEn: 'Entrance Fee',
-    valueFil: '₱100 / ₱50',
-    valueEn: '₱100 / ₱50',
-    subFil: 'Matanda / Bata, Estudyante, at Senior Citizen',
-    subEn: 'Adult / Child, Student & Senior Citizen',
+    valueFil: '₱110 / ₱55',
+    valueEn: '₱110 / ₱55',
+    subFil: 'Matanda (non-resident) / Residente ng Baguio · Bata ≤12 ₱27.50',
+    subEn: 'Adult (non-resident) / Baguio resident · Child ≤12 ₱27.50',
   },
   {
     icon: 'clock',
@@ -883,9 +803,9 @@ export const FAQS: FaqItem[] = [
     qFil: 'Magkano ang entrance fee?',
     qEn: 'How much is the entrance fee?',
     aFil:
-      'Ang entrance fee ay ₱100 para sa mga matanda at ₱50 para sa mga bata (4–12 taong gulang), estudyante (may valid ID), at senior citizen (may valid ID). Libre para sa mga batang 3 taong gulang pababa. Ang bayad ay ginagamit para sa maintenance at preservation ng hardin.',
+      'Mula Hulyo 1, 2026, ang entrance fee ay ₱110 para sa mga matatandang non-resident at ₱55 para sa mga residente ng Baguio (may valid ID). Ang mga batang non-resident na 12 taong gulang pababa ay ₱27.50. Ang mga estudyante at senior citizen ay may karapatang makakuha ng discounted rate — magdala ng valid ID at kumpirmahin ang kasalukuyang rate sa gate. Libre ang mga batang 3 taong gulang pababa. Ang bayad ay ginagamit para sa maintenance at preservation ng hardin.',
     aEn:
-      'The entrance fee is ₱100 for adults and ₱50 for children (4–12 years old), students (with valid ID), and senior citizens (with valid ID). Free for children 3 years old and below. The fee is used for garden maintenance and preservation.',
+      'As of July 1, 2026, the entrance fee is ₱110 for non-resident adults and ₱55 for Baguio resident adults (with valid ID). Non-resident children 12 years old and below pay ₱27.50. Students and senior citizens are eligible for discounted rates — bring a valid ID and confirm the current rate at the gate. Children 3 years old and below enter free. Fees fund garden maintenance and preservation.',
   },
   {
     qFil: 'Anong oras bukas ang Botanical Garden?',
@@ -923,9 +843,9 @@ export const FAQS: FaqItem[] = [
     qFil: 'Magkano ang entrance fee at sino ang may diskwento?',
     qEn: 'How much is the entrance fee and who gets a discount?',
     aFil:
-      'Ang karaniwang bayad ay ₱100 para sa mga matanda at ₱50 para sa mga batang 4–12 taong gulang, estudyante at senior citizen na may valid ID; libre ang mga batang 3 taong gulang pababa. Magdala ng cash — maaaring hindi tumanggap ng card ang ticket booth. Maaaring magbago ang mga rate, kaya kumpirmahin sa gate bago pumasok.',
+      'Mula Hulyo 1, 2026, ang karaniwang bayad ay ₱110 para sa mga matatandang non-resident at ₱55 para sa mga residente ng Baguio (may valid ID). Ang mga batang non-resident na 12 taong gulang pababa ay ₱27.50; libre ang mga batang 3 taong gulang pababa. Ang mga estudyante at senior citizen ay may discounted rate (magdala ng valid ID). Magdala ng cash — maaaring hindi tumanggap ng card ang ticket booth. Maaaring magbago ang mga rate, kaya kumpirmahin sa gate bago pumasok.',
     aEn:
-      'The standard rate is ₱100 for adults and ₱50 for children aged 4–12, students and senior citizens with a valid ID; children 3 years old and below enter free. Bring cash — the ticket booth may not accept cards. Rates can change, so confirm at the gate before entering.',
+      'As of July 1, 2026, the standard rate is ₱110 for non-resident adults and ₱55 for Baguio resident adults (with valid ID). Non-resident children 12 and below pay ₱27.50; children 3 years old and below enter free. Students and senior citizens are eligible for discounted rates (bring a valid ID). Bring cash — the ticket booth may not accept cards. Rates can change, so confirm at the gate before entering.',
   },
   {
     qFil: 'Paano pumunta sa Baguio Botanical Garden mula sa Burnham Park o Session Road?',
@@ -1030,6 +950,14 @@ export const FAQS: FaqItem[] = [
       'Karaniwang 1.5–2 oras para sa isang kumpletong paglilibot sa walong themed garden. Kung kasama mo ang mga bata, maglaan ng 2–3 oras; para sa photography, 3–4 oras. Madaling pagsamahin ang pagbisita sa Wright Park at The Mansion dahil ilang minuto lang ang layo nito.',
     aEn:
       'Usually 1.5–2 hours for a complete loop of the eight themed gardens. With children, allow 2–3 hours; for photography, 3–4 hours. The visit combines easily with Wright Park and The Mansion, which are only minutes away.',
+  },
+  {
+    qFil: 'Ano ang Baguio Arboretum Gallery at paano ito kaugnay ng Botanical Garden?',
+    qEn: 'What is the Baguio Arboretum Gallery and how is it connected to the Botanical Garden?',
+    aFil:
+      'Ang Baguio Arboretum Gallery ay isang katabing atraksyon sa Leonard Wood Road, malapit sa Botanical Garden, na nagtatampok ng forest trails, plant displays, at bird-related content. Ito ay hiwalay na lugar ngunit madaling iugnay sa iyong pagbisita sa Botanical Garden. Ayon sa anunsyo, ito ay nakatakdang magbukas sa Oktubre 19, 2026 — mangyaring kumpirmahin muna sa gate ang aktwal na status bago pumunta. Basahin ang aming hiwalay na gabay para sa mga detalye.',
+    aEn:
+      'The Baguio Arboretum Gallery is a neighbouring attraction on Leonard Wood Road, next to the Botanical Garden, featuring forest trails, plant displays, and bird-related content. It is a separate site but easy to combine with your Botanical Garden visit. As announced, it is scheduled to open on October 19, 2026 — please confirm its actual status at the gate before going. Read our separate guide for details.',
   },
 ];
 
@@ -1375,14 +1303,14 @@ export const DISCLAIMER_FIL = [
   'Ang website na ito ay isang independiyenteng, hindi pangkomersyal na proyektong pang-impormasyon para sa mga turista. Wala itong kaugnayan sa anumang ahensya ng gobyerno o opisyal na organisasyon.',
   'Ang mga impormasyon tungkol sa atraksyon ay sinuri at inihambing sa mga pampublikong sanggunian mula sa Baguio City Tourism Office, Department of Tourism (DOT) — Cordillera Administrative Region, at opisyal na website ng Lungsod ng Baguio. Walang anumang komersyal na rekomendasyon.',
   'Ang lahat ng mga larawang ipinapakita sa website na ito ay pag-aari ng kani-kanilang orihinal na photographer. Ang karapatang-ari at copyright ay nananatili sa mga lumikha ng larawan.',
-  'Ang rating, bilang ng review, at mga sipi ng review ay nagmula sa mga pampublikong review ng mga gumagamit ng Google Maps, na na-sync noong Setyembre 2026. Ang karapatang-ari ay nananatili sa mga orihinal na may-akda at sa Google Maps; ang mga ito ay ipinapakita lamang sa pahina at hindi isinama sa structured data ng site.',
+  'Ang rating at bilang ng review ay nagmula sa aggregate rating ng mga gumagamit ng Google Maps, na na-sync noong Oktubre 2026. Ang karapatang-ari ay nananatili sa orihinal na may-akda at sa Google Maps; ipinapakita lamang ang aggregate rating sa pahina at hindi isinama sa structured data ng site.',
 ];
 
 export const DISCLAIMER_EN = [
   'This website is an independent, non-commercial tourist information project. It is not affiliated with any government agency or official organization.',
   'Attraction information has been verified and cross-referenced with public sources from the Baguio City Tourism Office, the Department of Tourism (DOT) — Cordillera Administrative Region, and the official Baguio City website. No commercial recommendations are included.',
   'All images displayed on this website are the property of their respective original photographers. Rights and copyright remain with the image creators.',
-  'The rating, review count, and quoted reviews originate from public Google Maps user reviews, synced September 2026. Copyright remains with the original authors and Google Maps; they are shown on the page only and are not included in this site\'s structured data.',
+  'The rating and review count come from the aggregate Google Maps user rating, synced October 2026. Copyright remains with the original authors and Google Maps; only the aggregate rating is shown on the page and is not included in this site\'s structured data.',
 ];
 
 // --------------- Seasonal Visit Strategy ---------------

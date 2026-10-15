@@ -1,6 +1,6 @@
 ---
 import {
-  SITE, ENTITY, REVIEW_META, REVIEWS, SOURCES,
+  SITE, ENTITY, REVIEW_META, SOURCES,
   KEY_INFO, ATTRACTIONS, PRACTICAL_INFO, TRANSPORT_METHODS,
   FAQS, TIPS, GALLERY_IMAGES, NEARBY, HISTORY_TIMELINE, LEGENDS,
   DISCLAIMER_FIL, DISCLAIMER_EN,
@@ -40,15 +40,14 @@ const cityName = ENTITY.city;
 const shortName = ENTITY.shortName;
 const fullName = ENTITY.fullName;
 
-const reviewsTitle = isEn ? 'Google Maps Reviews' : 'Mga Review mula sa Google Maps';
+const reviewsTitle = isEn ? 'Google Maps Ratings' : 'Mga Rating sa Google Maps';
 const reviewsSourceText = isEn
-  ? 'Rating and review count synced from Google Maps (Google Maps) user reviews · September 2026 · View all Google Maps reviews↗'
-  : 'Rating at bilang ng review na nakasabay sa mga review ng gumagamit ng Google Maps (Google Maps) · Setyembre 2026 · Tingnan ang lahat ng review sa Google Maps↗';
+  ? 'Rating and review count synced from the Google Maps (Google Maps) aggregate rating · October 2026 · View all Google Maps reviews↗'
+  : 'Rating at bilang ng review na nakasabay sa aggregate rating ng Google Maps (Google Maps) · Oktubre 2026 · Tingnan ang lahat ng review sa Google Maps↗';
 const reviewsNote = isEn
-  ? 'Synced from Google Maps user reviews, synced September 2026; copyright belongs to the original authors and Google Maps.'
-  : 'Nakasabay sa mga review ng gumagamit ng Google Maps, petsa ng pag-sync: Setyembre 2026; ang karapatang-ari ay nananatili sa orihinal na may-akda at sa Google Maps.';
+  ? 'Synced from the Google Maps aggregate rating, synced October 2026; copyright belongs to the original authors and Google Maps.'
+  : 'Nakasabay sa aggregate rating ng Google Maps, petsa ng pag-sync: Oktubre 2026; ang karapatang-ari ay nananatili sa orihinal na may-akda at sa Google Maps.';
 const reviewsCta = isEn ? 'View all reviews on Google Maps' : 'Tingnan ang lahat ng review sa Google Maps';
-const reviewsFromLabel = isEn ? 'Google Maps user review' : 'Review ng gumagamit ng Google Maps';
 const sourcesTitle = isEn ? 'Sources & References' : 'Mga Pinagmumulan ng Impormasyon';
 const sourcesIntro = isEn
   ? 'The content of this page is drawn from public and official references. Below is the full list of sources, sync dates, and copyright notices.'
@@ -88,8 +87,11 @@ const breadcrumbItems = [
           <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/></svg>
           {currentLang === 'en' ? 'Baguio City, Philippines' : 'Lungsod ng Baguio, Pilipinas'}
         </span>
+        <p class="mx-auto w-fit rounded-full bg-black/20 backdrop-blur-sm px-3 py-1 text-[11px] text-white/80 border border-white/15">
+          {currentLang === 'en' ? 'Independent Visitor Guide · Not the official website' : 'Independiyenteng Gabay sa Pagbisita · Hindi opisyal na website'}
+        </p>
         <h1 class="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-extrabold tracking-tight leading-[1.1] drop-shadow-lg">
-          {`${fullName} (${cityName})`}
+          {isEn ? 'Baguio Botanical Garden – 2026 Visitor Guide' : `${fullName} (${cityName})`}
         </h1>
         <p class="text-lg sm:text-xl lg:text-2xl text-white/85 max-w-2xl mx-auto font-normal drop-shadow">
           {currentLang === 'en'
@@ -409,8 +411,8 @@ const breadcrumbItems = [
         <h2 class="section-heading">{reviewsTitle}</h2>
         <p class="section-subheading mx-auto">
           {isEn
-            ? `Ratings and reviews quoted from ${fullName} on Google Maps — shown here for reference only, with the source credited.`
-            : `Rating at mga review na sipi mula sa ${fullName} sa Google Maps — ipinapakita dito bilang sanggunian lamang, na may nakalagay na pinagmulan.`}
+            ? `The aggregate Google Maps rating for ${fullName} is shown here for reference only, with the source credited.`
+            : `Ang aggregate rating ng ${fullName} sa Google Maps ay ipinapakita dito bilang sanggunian lamang, na may nakalagay na pinagmulan.`}
         </p>
       </div>
 
@@ -435,8 +437,8 @@ const breadcrumbItems = [
           <div class="flex-1 space-y-3 text-center sm:text-left">
             <p class="text-sm text-cold-600 leading-relaxed">
               {isEn
-                ? `${fullName} (${cityName}) is rated ${REVIEW_META.rating} out of 5 by Google Maps users. The rating and review count below were synced in ${REVIEW_META.syncMonthEn} and may change over time — always check Google Maps for the latest figure.`
-                : `Ang ${fullName} (${cityName}) ay may rating na ${REVIEW_META.rating} sa 5 mula sa mga gumagamit ng Google Maps. Ang rating at bilang ng review ay na-sync noong ${REVIEW_META.syncMonthFil} at maaaring magbago — tingnan ang Google Maps para sa pinakabagong datos.`}
+                ? `${fullName} (${cityName}) has an aggregate rating of ${REVIEW_META.rating} out of 5 on Google Maps. The rating and review count shown here were synced in ${REVIEW_META.syncMonthEn} and may change over time — always check Google Maps for the latest figure.`
+                : `Ang ${fullName} (${cityName}) ay may aggregate rating na ${REVIEW_META.rating} sa 5 sa Google Maps. Ang rating at bilang ng review na ipinapakita dito ay na-sync noong ${REVIEW_META.syncMonthFil} at maaaring magbago — tingnan ang Google Maps para sa pinakabagong datos.`}
             </p>
             <p class="text-xs text-cold-500 leading-relaxed">
               {isEn ? 'Source note: ' : 'Paunawa sa pinagmulan: '}
@@ -444,28 +446,6 @@ const breadcrumbItems = [
             </p>
           </div>
         </div>
-      </div>
-
-      <!-- Review cards -->
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 max-w-6xl mx-auto">
-        {REVIEWS.map((r) => (
-          <figure class="card card-hover p-5 flex flex-col gap-3">
-            <div class="flex items-center justify-between gap-3">
-              <figcaption class="text-sm font-semibold text-pine-950">{r.authorEn}</figcaption>
-              <span class="flex items-center gap-0.5 text-rose-sand-500" aria-label={`${r.rating} / 5`}>
-                {Array.from({ length: r.rating }).map(() => (
-                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                ))}
-              </span>
-            </div>
-            <p class="text-xs text-cold-400">
-              {isEn ? r.dateEn : r.dateFil} · {reviewsFromLabel}
-            </p>
-            <blockquote class="text-sm text-cold-600 leading-relaxed flex-1">
-              {isEn ? r.textEn : r.textFil}
-            </blockquote>
-          </figure>
-        ))}
       </div>
 
       <!-- Source line + CTA -->
@@ -623,6 +603,35 @@ const breadcrumbItems = [
           </a>
         ))}
       </div>
+    </div>
+  </section>
+
+  <!-- ======= BAGUIO ARBORETUM GALLERY — INTERNAL LINK ======= -->
+  <section class="section-padding bg-pine-50">
+    <div class="container-page">
+      <a
+        href={`/${currentLang}/baguio-arboretum-gallery/`}
+        class="card card-hover flex flex-col sm:flex-row items-center gap-5 sm:gap-8 p-6 sm:p-8 border-pine-200 group"
+      >
+        <span class="text-5xl shrink-0">🌳</span>
+        <div class="flex-1 text-center sm:text-left">
+          <p class="text-[11px] font-semibold uppercase tracking-wider text-pine-600 mb-1">
+            {isEn ? 'Nearby · Opening October 19, 2026' : 'Malapit · Magbubukas Oktubre 19, 2026'}
+          </p>
+          <h3 class="text-xl sm:text-2xl font-bold text-pine-950">
+            {isEn ? 'Baguio Arboretum Gallery' : 'Baguio Arboretum Gallery'}
+          </h3>
+          <p class="text-sm text-cold-600 leading-relaxed mt-1">
+            {isEn
+              ? 'A new forest-trail and plant-display attraction right beside the Botanical Garden. Learn how it connects, its opening date, and the shared entrance & fees.'
+              : 'Isang bagong atraksyon na may forest trails at plant displays sa tabi ng Botanical Garden. Alamin ang koneksyon, petsa ng pagbukas, at entrance at bayad.'}
+          </p>
+        </div>
+        <span class="inline-flex items-center gap-2 rounded-xl bg-pine-600 group-hover:bg-pine-700 px-5 py-3 text-sm font-semibold text-white transition-all duration-300 group-hover:-translate-y-0.5 shrink-0">
+          {isEn ? 'Read the guide' : 'Basahin ang gabay'}
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14m-6-6l6 6-6 6"/></svg>
+        </span>
+      </a>
     </div>
   </section>
 
@@ -808,6 +817,17 @@ const breadcrumbItems = [
             </div>
           </details>
         ))}
+      </div>
+
+      <!-- Related internal link -->
+      <div class="max-w-3xl mx-auto mt-8 text-center">
+        <a
+          href={`/${currentLang}/baguio-arboretum-gallery/`}
+          class="inline-flex items-center gap-2 text-sm font-semibold text-pine-700 hover:text-pine-900 transition-colors"
+        >
+          {isEn ? 'Related: Baguio Arboretum Gallery (opening Oct 19, 2026)' : 'Kaugnay: Baguio Arboretum Gallery (magbubukas Oktubre 19, 2026)'}
+          <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14m-6-6l6 6-6 6"/></svg>
+        </a>
       </div>
     </div>
   </section>

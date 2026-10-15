@@ -1,5 +1,5 @@
 ---
-import { SITE, ENTITY, type FaqItem } from '../consts';
+import { SITE, ENTITY, REVIEW_META, type FaqItem } from '../consts';
 import { getLangFromUrl, languages, defaultLang, type Lang } from '../i18n/ui';
 import BaseHead from '../components/BaseHead.astro';
 import Navbar from '../components/Navbar.astro';
@@ -86,18 +86,23 @@ const attractionSchema = {
   additionalProperty: [
     {
       '@type': 'PropertyValue',
-      name: isEn ? 'Adult entrance fee' : 'Bayad sa pagpasok (matanda)',
-      value: 'PHP 100',
+      name: isEn ? 'Adult entrance fee (non-resident)' : 'Bayad sa pagpasok (matanda, non-resident)',
+      value: 'PHP 110',
     },
     {
       '@type': 'PropertyValue',
-      name: isEn ? 'Child, student & senior citizen entrance fee' : 'Bayad sa pagpasok (bata, estudyante, senior)',
-      value: 'PHP 50',
+      name: isEn ? 'Adult entrance fee (Baguio resident)' : 'Bayad sa pagpasok (matanda, residente ng Baguio)',
+      value: 'PHP 55',
     },
     {
       '@type': 'PropertyValue',
-      name: isEn ? 'Entrance fee for children 3 years old and below' : 'Bayad sa pagpasok (3 taong gulang pababa)',
-      value: 'PHP 0',
+      name: isEn ? 'Child entrance fee (non-resident, 12 & below)' : 'Bayad sa pagpasok (bata, non-resident, 12 pababa)',
+      value: 'PHP 27.50',
+    },
+    {
+      '@type': 'PropertyValue',
+      name: isEn ? 'Free admission' : 'Libreng pagpasok',
+      value: isEn ? 'Children 3 years old and below' : 'Bata 3 taong gulang pababa',
     },
   ],
   address: {
@@ -116,6 +121,11 @@ const attractionSchema = {
   hasMap: ENTITY.mapsShareUrl,
   telephone: SITE.phone,
   sameAs: [ENTITY.mapsShareUrl, ENTITY.govtTourismUrl, ENTITY.dotUrl],
+  aggregateRating: {
+    '@type': 'AggregateRating',
+    ratingValue: REVIEW_META.rating,
+    reviewCount: REVIEW_META.reviewCount,
+  },
   openingHoursSpecification: {
     '@type': 'OpeningHoursSpecification',
     dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
