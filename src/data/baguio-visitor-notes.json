@@ -1,0 +1,650 @@
+{
+  "wright-park": {
+    "focus": [
+      "The reflecting Pool of Pines and the riding circle occupy different levels below The Mansion. Compare the formal line of trees at the pool with the open riding ground below.",
+      "Magkaibang antas ang Pool of Pines na sumasalamin sa mga puno at ang palaruan ng mga kabayo sa ibaba ng The Mansion. Paghambingin ang tuwid na hanay ng pino sa lawa at ang maluwang na sakayan sa ibaba."
+    ],
+    "steps": [
+      [
+        "Start at the Romulo Drive end of the reflecting pool.",
+        "Magsimula sa dulo ng lawa sa Romulo Drive."
+      ],
+      [
+        "Follow the long edge of the pool. Use the connecting steps only if you want to continue to the riding circle.",
+        "Sundan ang mahabang gilid ng lawa. Gamitin ang nagdurugtong na hagdan kung tutuloy sa sakayan ng kabayo."
+      ]
+    ],
+    "faq": [
+      [
+        "Can I see the pool without using the long staircase?",
+        "Makikita ba ang lawa nang hindi dumaraan sa mahabang hagdan?"
+      ],
+      [
+        "Yes. Start on Romulo Drive by the upper pool instead of climbing from the riding circle.",
+        "Oo. Magsimula sa Romulo Drive sa tabi ng lawa sa itaas sa halip na umakyat mula sa sakayan."
+      ]
+    ]
+  },
+  "the-mansion": {
+    "focus": [
+      "The presidential summer residence sits behind a ceremonial gate facing Wright Park. From the road, use the gate and the lawn behind it to read the formal approach to the house.",
+      "Nasa likod ng seremonyal na tarangkahan na kaharap ng Wright Park ang tirahan ng pangulo tuwing tag-init. Mula sa daan, pagmasdan ang tarangkahan at damuhan upang makita ang pormal na lapit sa bahay."
+    ],
+    "steps": [
+      [
+        "Start on the public side of the Romulo Drive gate.",
+        "Magsimula sa pampublikong panig ng tarangkahan sa Romulo Drive."
+      ],
+      [
+        "For a booked museum tour, follow the entrance instructions in your reservation. For an exterior visit, continue across to Wright Park at a safe crossing.",
+        "Kung may reserbasyon sa museo, sundin ang tagubilin sa pagpasok. Kung sa labas lang bibisita, tumuloy sa Wright Park gamit ang ligtas na tawiran."
+      ]
+    ],
+    "faq": [
+      [
+        "Can I join the museum tour after taking photos at the gate?",
+        "Maaari ba akong sumali sa paglilibot sa museo matapos kumuha ng larawan sa tarangkahan?"
+      ],
+      [
+        "Use the museum’s online reservation form at least three working days before your visit and follow the instructions for your booked slot.",
+        "Gamitin ang pormularyo ng museo sa internet nang hindi bababa sa tatlong araw ng trabaho bago bumisita at sundin ang tagubilin para sa iyong takdang oras."
+      ]
+    ]
+  },
+  "mines-view-park": {
+    "focus": [
+      "The named viewpoint looks beyond Baguio’s built-up ridge toward the former mining landscape. The depth is easiest to see by comparing the near rooftops with the ridges further away.",
+      "Nakatanaw ang liwasan mula sa gilid ng lungsod patungo sa dating pook ng pagmimina. Makikita ang lalim ng tanawin kung paghahambingin ang malalapit na bubong at malalayong gulod."
+    ],
+    "steps": [
+      [
+        "Enter from Outlook Drive on the stalls side.",
+        "Pumasok mula sa Outlook Drive sa panig ng mga puwesto."
+      ],
+      [
+        "Walk through the stalls to the observation railing. Return by the same approach and finish shopping after the viewpoint.",
+        "Daanan ang mga puwesto patungo sa rehas ng tanawan. Bumalik sa parehong daan at saka mamili."
+      ]
+    ],
+    "faq": [
+      [
+        "What if clouds cover the valley?",
+        "Paano kung natatakpan ng ulap ang lambak?"
+      ],
+      [
+        "Browse the stalls first, then give the viewpoint another look before continuing to Gibraltar Road.",
+        "Siyasatin muna ang mga puwesto at silipin muli ang tanawan bago tumuloy sa Gibraltar Road."
+      ]
+    ]
+  },
+  "good-shepherd-convent": {
+    "focus": [
+      "The convent shop is associated with Mountain Maid preserves. Look for the shop signs and compare the storage instructions on chilled ube and shelf-stable products.",
+      "Kilala ang tindahan ng kumbento sa mga produktong Mountain Maid. Hanapin ang karatula at paghambingin ang tagubilin sa pag-iimbak ng malamig na halayang ube at mga produktong hindi kailangang palamigin."
+    ],
+    "steps": [
+      [
+        "Use the Gibraltar Road gate and follow the visitor or shop signs.",
+        "Gamitin ang tarangkahan sa Gibraltar Road at sundin ang karatula para sa bisita o tindahan."
+      ],
+      [
+        "Check the displays before joining the purchase queue. Return to Gibraltar Road with purchases packed upright.",
+        "Tingnan ang paninda bago pumila. Bumalik sa Gibraltar Road na nakatayong maayos ang mga binili."
+      ]
+    ],
+    "faq": [
+      [
+        "Should I buy chilled preserves before a long sightseeing day?",
+        "Dapat ba akong bumili ng kailangang palamiging pasalubong bago ang mahabang pamamasyal?"
+      ],
+      [
+        "Place this stop near the end of your outing or bring a bag that keeps the jars at the temperature specified on the label.",
+        "Ilagay ang hintuang ito sa dulo ng pamamasyal o magdala ng lalagyang nagpapanatili sa mga garapon sa temperaturang nakasaad sa etiketa."
+      ]
+    ]
+  },
+  "teachers-camp": {
+    "focus": [
+      "The historic DepEd campus brings timber institutional buildings and formal grounds together among the pines. Look for the deep verandas and the gaps between buildings that let the grounds remain green.",
+      "Pinagsasama ng makasaysayang kampus ng DepEd ang mga gusaling kahoy at maayos na bakuran sa pagitan ng mga pino. Pagmasdan ang malalalim na beranda at ang puwang sa pagitan ng mga gusali."
+    ],
+    "steps": [
+      [
+        "Go to the staffed gate on Leonard Wood Road.",
+        "Pumunta sa tarangkahang may bantay sa Leonard Wood Road."
+      ],
+      [
+        "Follow the route indicated by staff and turn back before areas reserved for training or lodging.",
+        "Sundan ang daang itinuro ng kawani at bumalik bago makarating sa bahaging nakalaan sa pagsasanay o tuluyan."
+      ]
+    ],
+    "faq": [
+      [
+        "Where should a visiting group check in?",
+        "Saan dapat magparehistro ang grupong bibisita?"
+      ],
+      [
+        "Start at the staffed gate and explain the purpose of the visit before walking into the campus.",
+        "Magsimula sa tarangkahang may bantay at ipaliwanag ang pakay bago maglakad papasok sa kampus."
+      ]
+    ]
+  },
+  "bamboo-sanctuary": {
+    "focus": [
+      "The bamboo grove in the seminary grounds is a planted collection. Compare the thickness and tilt of stems at the path edge with the dense canopy high above.",
+      "Ang kawayanan sa bakuran ng seminaryo ay isang koleksiyon ng mga itinanim na kawayan. Paghambingin ang kapal at hilig ng mga tangkay sa gilid ng landas at sa makapal na dahon sa itaas."
+    ],
+    "steps": [
+      [
+        "Approach the St. Francis Xavier Seminary entrance in Liteng.",
+        "Lumapit sa pasukan ng St. Francis Xavier Seminary sa Liteng."
+      ],
+      [
+        "Follow the marked visitor route through the grove, then retrace the path out of the seminary grounds.",
+        "Sundan ang itinakdang landas sa kawayanan at bumalik sa parehong daan palabas sa bakuran."
+      ]
+    ],
+    "faq": [
+      [
+        "What shoes suit the bamboo path after rain?",
+        "Anong sapatos ang angkop sa landas kapag bagong ulan?"
+      ],
+      [
+        "Use shoes with textured soles. Walk carefully on wet sections and give others room to pass on the narrow paths.",
+        "Gumamit ng sapatos na may magaspang na suwelas. Dahan-dahang lumakad sa basang bahagi at magbigay-daan sa makitid na landas."
+      ]
+    ]
+  },
+  "pink-sisters-convent": {
+    "focus": [
+      "The chapel is part of an active religious community. Its public worship space and the convent grounds serve different purposes. Notice the quiet transition from Brent Road to the chapel entrance.",
+      "Bahagi ang kapilya ng isang aktibong pamayanang panrelihiyon. Magkaiba ang gamit ng sambahang bukas sa publiko at ng bakuran ng kumbento. Damhin ang paglipat mula sa Brent Road tungo sa tahimik na pasukan."
+    ],
+    "steps": [
+      [
+        "Start at the public chapel gate on Brent Road.",
+        "Magsimula sa pampublikong tarangkahan ng kapilya sa Brent Road."
+      ],
+      [
+        "Read the notices before entering. Leave through the public gate after your stop, keeping voices low around the chapel.",
+        "Basahin ang mga paskil bago pumasok. Lumabas sa pampublikong tarangkahan at hinaan ang boses malapit sa kapilya."
+      ]
+    ],
+    "faq": [
+      [
+        "Can I walk around the convent buildings?",
+        "Maaari ba akong umikot sa mga gusali ng kumbento?"
+      ],
+      [
+        "Use the public chapel approach and respect areas reserved for the community.",
+        "Gamitin ang pampublikong daan sa kapilya at igalang ang mga bahaging nakalaan sa pamayanan."
+      ]
+    ]
+  },
+  "panagbenga-park": {
+    "focus": [
+      "This small planted park works as a green pause beside a busy junction. Look closely at the plant beds, where flowers and foliage are easier to appreciate than from the road.",
+      "Munting pahingahan ang liwasang ito sa tabi ng abalang sangandaan. Pagmasdan nang malapitan ang mga taniman upang mas makita ang mga bulaklak at dahon."
+    ],
+    "steps": [
+      [
+        "Approach from the park side of Loakan Road and South Drive.",
+        "Lumapit mula sa panig ng liwasan sa Loakan Road at South Drive."
+      ],
+      [
+        "Walk the paths between the planted beds, then return to the entrance before continuing along South Drive.",
+        "Lakarin ang mga daan sa pagitan ng taniman at saka bumalik sa pasukan bago tumuloy sa South Drive."
+      ]
+    ],
+    "faq": [
+      [
+        "How much time should I set aside?",
+        "Gaano katagal ang dapat kong ilaan?"
+      ],
+      [
+        "Plan a short pause for the planted beds and photos before continuing to another stop.",
+        "Maglaan ng maikling paghinto para sa mga taniman at larawan bago tumuloy sa susunod na pasyalan."
+      ]
+    ]
+  },
+  "burnham-park": {
+    "focus": [
+      "The lake and public recreation grounds reflect the early city plan associated with Daniel Burnham. Compare the open water with the busier rental areas around the paths.",
+      "Makikita sa lawa at pampublikong libangan ang maagang plano ng lungsod na kaugnay ni Daniel Burnham. Paghambingin ang maluwang na lawa at ang mas abalang mga paupahan sa paligid."
+    ],
+    "steps": [
+      [
+        "Enter on the Jose Abad Santos Drive side and walk to the lake.",
+        "Pumasok sa panig ng Jose Abad Santos Drive at maglakad patungo sa lawa."
+      ],
+      [
+        "Follow the lakeside path before deciding whether to rent a boat or bicycle. Return to your meeting point by the lake.",
+        "Sundan ang landas sa tabi ng lawa bago magpasya kung aarkila ng bangka o bisikleta. Bumalik sa inyong tagpuan sa tabi ng lawa."
+      ]
+    ],
+    "faq": [
+      [
+        "Do I have to rent a boat to enjoy the park?",
+        "Kailangan bang umarkila ng bangka para masiyahan sa liwasan?"
+      ],
+      [
+        "No. The lakeside paths provide a complete walking visit. Ask operators about boat or bicycle charges only if you want to rent.",
+        "Hindi. Maaaring libutin ang liwasan sa mga landas sa tabi ng lawa. Itanong lamang ang presyo ng bangka o bisikleta kung nais umarkila."
+      ]
+    ]
+  },
+  "baguio-cathedral": {
+    "focus": [
+      "Our Lady of the Atonement Cathedral sits above Session Road. Its twin towers mark the skyline, while the front steps show the change in height between the church and the commercial streets below.",
+      "Nasa itaas ng Session Road ang Katedral ng Our Lady of the Atonement. Kitang-kita sa lungsod ang kambal na tore, habang ipinapakita ng hagdan ang agwat ng taas mula sa mga kalye ng tindahan."
+    ],
+    "steps": [
+      [
+        "Approach by Cathedral Loop or climb from Session Road.",
+        "Lumapit sa Cathedral Loop o umakyat mula sa Session Road."
+      ],
+      [
+        "Pause on the forecourt for a view of the façade, then use the public entrance when worship arrangements allow.",
+        "Huminto sa harap upang makita ang harapan ng simbahan, saka gamitin ang pampublikong pasukan kapag pinapayagan ng mga gawain sa pagsamba."
+      ]
+    ],
+    "faq": [
+      [
+        "How can I avoid the stair approach from Session Road?",
+        "Paano maiiwasan ang hagdan mula sa Session Road?"
+      ],
+      [
+        "Use Cathedral Loop as the taxi drop-off and meet your driver there on the return.",
+        "Magpababa ng taksi sa Cathedral Loop at doon din magpasundo."
+      ]
+    ]
+  },
+  "baguio-museum": {
+    "focus": [
+      "The museum began in 1977 as the Baguio Mountain Provinces Museum. Compare how objects and clothing are grouped by Cordillera community as you move between exhibits.",
+      "Nagsimula ang museo noong 1977 bilang Baguio Mountain Provinces Museum. Paghambingin kung paano pinagsama-sama ang mga bagay at kasuotan ayon sa pamayanan ng Cordillera."
+    ],
+    "steps": [
+      [
+        "Go to the museum entrance by Governor Pack Road and Harrison Road.",
+        "Pumunta sa pasukan ng museo sa Governor Pack Road at Harrison Road."
+      ],
+      [
+        "Start with the exhibit labels, then circle back to the objects that caught your eye. Ask about photography before taking pictures.",
+        "Unahin ang mga paliwanag sa eksibit at balikan ang mga bagay na nakatawag ng pansin. Magtanong muna tungkol sa pagkuha ng larawan."
+      ]
+    ],
+    "faq": [
+      [
+        "Is this the same museum as Museo Kordilyera?",
+        "Iisa ba ito at ang Museo Kordilyera?"
+      ],
+      [
+        "They have separate entrances. Use the Baguio Museum address at Harrison Road for this visit. Museo Kordilyera is inside UP Baguio.",
+        "Magkaiba ang pasukan. Gamitin ang adres ng Baguio Museum sa Harrison Road. Nasa loob ng UP Baguio ang Museo Kordilyera."
+      ]
+    ]
+  },
+  "museo-kordilyera": {
+    "focus": [
+      "UP Baguio’s ethnographic museum uses changing exhibits to place Cordillera textiles and objects in the context of their makers. Read the labels before comparing patterns and materials across cases.",
+      "Gumagamit ang museo ng etnograpiya ng UP Baguio ng nagbabagong eksibit upang maipakita ang mga tela at bagay ng Cordillera sa konteksto ng mga gumawa nito. Basahin ang mga paliwanag bago ihambing ang disenyo at materyales."
+    ],
+    "steps": [
+      [
+        "Ask at the UP Baguio gate on Governor Pack Road for the museum entrance.",
+        "Itanong sa tarangkahan ng UP Baguio sa Governor Pack Road ang pasukan ng museo."
+      ],
+      [
+        "Follow the current exhibit through in order, then revisit one display to look closely at its labels and materials.",
+        "Sundan ang kasalukuyang eksibit ayon sa pagkakasunod at balikan ang isang bahagi upang suriin ang paliwanag at materyales."
+      ]
+    ],
+    "faq": [
+      [
+        "Can I go straight to the galleries from the road?",
+        "Maaari ba akong dumiretso sa galeriya mula sa kalsada?"
+      ],
+      [
+        "Enter through the campus gate, then follow the visitor directions to the museum.",
+        "Pumasok sa tarangkahan ng kampus at sundin ang direksiyon para sa mga bisita."
+      ]
+    ]
+  },
+  "session-road": {
+    "focus": [
+      "From the sloping sidewalk, look above store signs for upper façades and balconies. The cathedral stairway breaks the commercial frontage.",
+      "Mula sa paakyat na bangketa, tingnan ang mga balkonahe sa itaas ng mga karatula. Nasa pagitan ng mga tindahan ang hagdan ng katedral."
+    ],
+    "steps": [
+      [
+        "Start from the lower end near the market or reverse the route for an easier descent.",
+        "Magsimula sa ibabang dulo malapit sa pamilihan o baligtarin ang ruta para mas madaling bumaba."
+      ],
+      [
+        "Follow the sidewalk to the cathedral staircase and cross at marked crossings.",
+        "Sundan ang bangketa hanggang sa hagdan ng katedral at gumamit ng markadong tawiran."
+      ]
+    ]
+  },
+  "baguio-public-market": {
+    "focus": [
+      "Produce, coffee and dry goods occupy distinct rows. Read the aisle signs and compare prices by weight before buying fresh produce.",
+      "Magkakahiwalay ang mga hanay ng gulay, kape at tuyong paninda. Basahin ang karatula sa pasilyo at paghambingin ang presyo ayon sa timbang bago bumili."
+    ],
+    "steps": [
+      [
+        "Choose a visible meeting point by the Magsaysay Avenue entrance.",
+        "Pumili ng madaling makitang tagpuan sa pasukan sa Magsaysay Avenue."
+      ],
+      [
+        "Walk one row at a time. Return to the entrance before exploring another section.",
+        "Isa-isahin ang mga hanay. Bumalik sa pasukan bago lumipat sa ibang bahagi."
+      ]
+    ]
+  },
+  "baguio-night-market": {
+    "focus": [
+      "Harrison Road becomes a temporary market in the evening. Walk a full row before choosing among similar stalls and allow room for people moving in both directions.",
+      "Nagiging pansamantalang pamilihan ang Harrison Road sa gabi. Baybayin muna ang isang buong hanay bago pumili sa magkakatulad na puwesto at magbigay-daan sa mga naglalakad sa magkabilang direksiyon."
+    ],
+    "steps": [
+      [
+        "Approach from the Burnham Park side once the stalls are set up.",
+        "Lumapit mula sa panig ng Burnham Park kapag nakahanay na ang mga puwesto."
+      ],
+      [
+        "Pick a visible meeting point outside the rows, then walk back toward it as you shop.",
+        "Pumili ng madaling makitang tagpuan sa labas ng mga hanay at bumalik patungo roon habang namimili."
+      ]
+    ]
+  },
+  "sky-ranch-baguio": {
+    "focus": [
+      "The Ferris wheel marks the ride area on Luneta Hill. In clear weather the open hilltop gives a wider view over the city.",
+      "Palatandaan sa sakayan sa Luneta Hill ang malaking gulong. Kapag maaliwalas, mas malawak ang tanaw sa lungsod mula sa bukas na burol."
+    ],
+    "steps": [
+      [
+        "Follow the Sky Ranch signs from the mall side of Luneta Hill.",
+        "Sundan ang karatula ng Sky Ranch mula sa panig ng mall sa Luneta Hill."
+      ],
+      [
+        "Read the posted prices and height limits before choosing rides or joining a queue.",
+        "Basahin ang presyo at limitasyon sa taas bago pumili ng sakayan o pumila."
+      ]
+    ]
+  },
+  "ili-likha": {
+    "focus": [
+      "Timber stairs and reused materials connect food stalls and creative spaces at several levels. Look up from the first landing to see how the platforms interlock.",
+      "Pinagdurugtong ng hagdang kahoy at materyales na muling ginamit ang mga kainan at malikhaing espasyo. Tumingala mula sa unang pahingahan upang makita kung paano nagdurugtong ang mga plataporma."
+    ],
+    "steps": [
+      [
+        "Find the Assumption Road entrance and pause at the first landing.",
+        "Hanapin ang pasukan sa Assumption Road at huminto sa unang pahingahan."
+      ],
+      [
+        "Visit one open level at a time and return by the main stairs.",
+        "Isa-isahin ang mga bukas na palapag at bumalik sa pangunahing hagdan."
+      ]
+    ]
+  },
+  "oh-my-gulay": {
+    "focus": [
+      "Inside La Azotea, timber, plants and artworks shape the café. Look at how seats fit around the crafted details and narrow walkways.",
+      "Kahoy, halaman at mga likhang-sining ang humuhubog sa kapihan sa La Azotea. Pagmasdan kung paano inayos ang mga upuan sa paligid ng likhang-kamay at makikitid na daanan."
+    ],
+    "steps": [
+      [
+        "Find the La Azotea Building entrance on Session Road.",
+        "Hanapin ang pasukan ng La Azotea Building sa Session Road."
+      ],
+      [
+        "Take the stairs to the café and keep the paths clear while looking around the seating area.",
+        "Umakyat sa kapihan at panatilihing maluwag ang mga daanan habang tumitingin sa lugar na inuupuan."
+      ]
+    ]
+  },
+  "slu-museum": {
+    "focus": [
+      "The university museum presents objects in the context of Igorot cultural practices. Use the labels to connect clothing and tools to their uses.",
+      "Inilalahad ng museo ng unibersidad ang mga bagay ayon sa mga gawaing pangkultura ng mga Igorot. Basahin ang mga paliwanag upang maiugnay ang kasuotan at kagamitan sa gamit ng mga ito."
+    ],
+    "steps": [
+      [
+        "Ask at the Bonifacio Street gate about visitor admission and carry identification.",
+        "Magtanong sa tarangkahan sa Bonifacio Street tungkol sa pagpasok at magdala ng pagkakakilanlan."
+      ],
+      [
+        "Follow the campus directions and ask the museum staff about photography.",
+        "Sundin ang direksiyon sa kampus at magtanong sa kawani ng museo tungkol sa pagkuha ng larawan."
+      ]
+    ]
+  },
+  "baguio-convention-center": {
+    "focus": [
+      "The forecourt and main doors serve arrivals for exhibitions and gatherings on Governor Pack Road. The event programme determines what there is to see inside.",
+      "Dinadaanan ang harapan at pangunahing pinto ng mga dadalo sa eksibit at pagtitipon sa Governor Pack Road. Ang programa ng kaganapan ang nagtatakda kung ano ang makikita sa loob."
+    ],
+    "steps": [
+      [
+        "Use the entrance named by your event organiser.",
+        "Gamitin ang pasukang tinukoy ng tagapag-organisa ng kaganapan."
+      ],
+      [
+        "After checking in, follow the signs to the right hall and agree where to meet afterward.",
+        "Pagkatapos magparehistro, sundin ang mga karatula sa tamang bulwagan at magtakda ng tagpuan pagkatapos."
+      ]
+    ]
+  },
+  "mirador-heritage-park": {
+    "focus": [
+      "Wooded paths join contemplative spaces on the hillside. The gate at the Peace Memorial frames the view and gives the uphill walk a clear endpoint.",
+      "Pinagdurugtong ng mga landas sa kakahuyan ang mga lugar para sa pagninilay. Binabalangkas ng tarangkahan sa bantayog ng kapayapaan ang tanawin sa dulo ng akyatin."
+    ],
+    "steps": [
+      [
+        "Use the park entrance on St. Theresa Extension.",
+        "Gamitin ang pasukan ng liwasan sa St. Theresa Extension."
+      ],
+      [
+        "Follow the signed paths to the memorial, then descend along the visitor route without crossing prayer areas.",
+        "Sundan ang mga palatandaan patungo sa bantayog at bumaba sa daanan ng bisita nang hindi tumatawid sa mga lugar-dalanginan."
+      ]
+    ]
+  },
+  "lourdes-grotto": {
+    "focus": [
+      "Landings divide the pilgrimage staircase into shorter climbs before the Marian shrine. Pause at a landing where you can leave the middle of the staircase clear.",
+      "Hinahati ng mga pahingahan ang hagdan ng mga peregrino bago marating ang dambana ni Maria. Huminto sa patag na bahagi at panatilihing maluwag ang gitna ng hagdan."
+    ],
+    "steps": [
+      [
+        "Begin at the foot of the pilgrimage stairs on the Dominican Hill Road side.",
+        "Magsimula sa paanan ng hagdan ng mga peregrino sa panig ng Dominican Hill Road."
+      ],
+      [
+        "Visit the shrine quietly and take the same staircase back down, leaving space for other visitors.",
+        "Tahimik na bumisita sa dambana at bumaba sa parehong hagdan habang nagbibigay-daan sa ibang bisita."
+      ]
+    ]
+  },
+  "heritage-hill": {
+    "focus": [
+      "The arches and broad façade of the former Diplomat Hotel read especially well from the grounds, where the whole building can be seen against the ridge.",
+      "Kitang-kita mula sa bakuran ang mga arko at malapad na harapan ng dating Diplomat Hotel, kasama ang gulod sa likod nito."
+    ],
+    "steps": [
+      [
+        "Follow the signed Heritage Hill approach on Dominican Hill Road.",
+        "Sundan ang karatula patungong Heritage Hill sa Dominican Hill Road."
+      ],
+      [
+        "Use the marked viewing areas for the façade and observe barriers around closed rooms.",
+        "Gamitin ang itinakdang tanawan para kuhanan ang harapan at igalang ang mga harang sa saradong silid."
+      ]
+    ]
+  },
+  "tam-awan-village": {
+    "focus": [
+      "Cordillera houses and art spaces stand along a wooded slope. Compare the raised timber floors, roof shapes and ways the houses are fitted into the terrain.",
+      "Nasa makahoy na dalisdis ang mga bahay ng Cordillera at lugar para sa sining. Paghambingin ang nakataas na sahig na kahoy, hugis ng bubong at pagkakalagay ng mga bahay sa dalisdis."
+    ],
+    "steps": [
+      [
+        "Start at reception on Long Long Benguet Road.",
+        "Magsimula sa tanggapan sa Long Long Benguet Road."
+      ],
+      [
+        "Follow the house path and enter the displays or rooms indicated by staff.",
+        "Sundan ang daan sa pagitan ng mga bahay at pumasok sa eksibit o silid na itinuro ng kawani."
+      ]
+    ]
+  },
+  "igorot-stone-kingdom": {
+    "focus": [
+      "The terraces and stairs change the angle on the stonework as you climb. From a platform, compare the pattern of the adjoining walls with the wider view across the hillside.",
+      "Nagbabago ang anggulo sa mga batong pader habang umaakyat sa mga terasa at hagdan. Mula sa plataporma, paghambingin ang ayos ng magkadugtong na pader at malawak na tanawin sa dalisdis."
+    ],
+    "steps": [
+      [
+        "Enter at the signed attraction gate on Long Long Benguet Road.",
+        "Pumasok sa tarangkahang may karatula sa Long Long Benguet Road."
+      ],
+      [
+        "Follow the public terraces in stages and use the marked stairs on the way down.",
+        "Isa-isahin ang mga terasa para sa bisita at gamitin ang itinakdang hagdan sa pagbaba."
+      ]
+    ]
+  },
+  "easter-weaving-room": {
+    "focus": [
+      "A showroom and workshop connect the finished cloth to the process of making it. Compare the thread patterns on a loom with the colours in a completed textile.",
+      "Pinag-uugnay ng tanghalan at pagawaan ang hinabing tela at paraan ng paggawa nito. Paghambingin ang disenyo ng mga sinulid sa habihan at ang kulay sa tapos na tela."
+    ],
+    "steps": [
+      [
+        "Find the showroom on Easter Road in Guisad.",
+        "Hanapin ang tanghalan sa Easter Road sa Guisad."
+      ],
+      [
+        "Ask whether visitors can watch a loom, then compare the finished textiles in the shop.",
+        "Itanong kung maaaring panoorin ang paghahabi, saka paghambingin ang mga tapos na tela sa tindahan."
+      ]
+    ]
+  },
+  "maryknoll-sanctuary": {
+    "focus": [
+      "Outdoor stations tell a story about the earth. At each station, read the interpretation before looking at how the surrounding woods frame it.",
+      "Naglalahad ng kuwento tungkol sa daigdig ang mga himpilan sa labas. Sa bawat himpilan, basahin ang paliwanag bago pagmasdan ang nakapaligid na kakahuyan."
+    ],
+    "steps": [
+      [
+        "Start at reception in Campo Sioco and ask for the order of the stations.",
+        "Magsimula sa tanggapan sa Campo Sioco at itanong ang pagkakasunod ng mga himpilan."
+      ],
+      [
+        "Read the stations in sequence and return to reception by the visitor path.",
+        "Basahin ang mga himpilan ayon sa pagkakasunod at bumalik sa tanggapan sa daanang pambisita."
+      ]
+    ]
+  },
+  "john-hay-yellow-trail": {
+    "focus": [
+      "The named trail threads through Camp John Hay’s pine woods. Coloured markers are the useful landmarks at junctions where paths and roads meet.",
+      "Bumabagtas ang landas sa kakahuyan ng pino sa Camp John Hay. Mahalaga ang mga tandang may kulay sa mga sangandaang nagtatagpo ang landas at kalsada."
+    ],
+    "steps": [
+      [
+        "Ask staff which Yellow Trail entrance is open and give the pickup point to your driver.",
+        "Itanong sa kawani kung aling pasukan ng Yellow Trail ang bukas at sabihin sa drayber ang lugar ng sundo."
+      ],
+      [
+        "Follow the markers to the agreed exit or retrace the path to the same entrance.",
+        "Sundan ang mga tanda patungo sa napagkasunduang labasan o bumalik sa parehong pasukan."
+      ]
+    ]
+  },
+  "bell-house": {
+    "focus": [
+      "Bell House is part of the Camp John Hay Historical Core near the amphitheatre. See how the house sits above the formal garden from the public path.",
+      "Bahagi ng Historical Core ng Camp John Hay ang Bell House malapit sa ampiteatro. Mula sa pampublikong daan, pagmasdan kung paano nakaangat ang bahay sa maayos na hardin."
+    ],
+    "steps": [
+      [
+        "Use the Historical Core visitor entrance.",
+        "Gamitin ang pasukan ng mga bisita sa Historical Core."
+      ],
+      [
+        "See the house first and take the open path toward the garden or amphitheatre afterward.",
+        "Unahin ang bahay at saka sundan ang bukas na daan patungo sa hardin o ampiteatro."
+      ]
+    ]
+  },
+  "lions-head": {
+    "focus": [
+      "A wide view from the legal stopping area shows how the oversized lion carving sits on the side of Kennon Road, close to the wooded slopes.",
+      "Mula sa pinapayagang hintuan, makikita kung paano nakalagay ang malaking inukit na leon sa tabi ng Kennon Road, malapit sa makahoy na dalisdis."
+    ],
+    "steps": [
+      [
+        "Check road advisories and pull in only at a legal stopping place.",
+        "Tingnan ang mga abiso sa kalsada at huminto lamang sa pinapayagang lugar."
+      ],
+      [
+        "Stay inside the designated roadside area and return without stepping into traffic.",
+        "Manatili sa nakalaang bahagi sa tabi ng daan at bumalik nang hindi pumapasok sa daloy ng trapiko."
+      ]
+    ]
+  },
+  "bencab-museum": {
+    "focus": [
+      "Philippine art and Cordillera collections occupy levels looking out toward the valley. Notice how the outside view changes between galleries.",
+      "Nasa mga palapag na nakaharap sa lambak ang sining ng Pilipinas at mga koleksiyon ng Cordillera. Pansinin ang pagbabago ng tanawin sa paglipat ng galeriya."
+    ],
+    "steps": [
+      [
+        "Start at the visitor entrance on Asin Road in Tuba.",
+        "Magsimula sa pasukan ng bisita sa Asin Road sa Tuba."
+      ],
+      [
+        "Follow the open gallery levels, allow time for stairs and meet your ride at the entrance.",
+        "Libutin ang mga bukas na palapag, maglaan ng oras sa hagdan at magpasundo sa pasukan."
+      ]
+    ]
+  },
+  "bell-church": {
+    "focus": [
+      "Decorated gates, tiled roofs and courtyards mark the Chinese temple compound. The successive gates frame the approach to inner worship spaces.",
+      "Palatandaan ng templong Tsino ang pinalamutian na mga tarangkahan, baldosa sa bubong at mga patyo. Binabalangkas ng magkakasunod na tarangkahan ang daan patungo sa mga sambahan sa loob."
+    ],
+    "steps": [
+      [
+        "Use the Bell Church Road entrance in La Trinidad.",
+        "Gamitin ang pasukan sa Bell Church Road sa La Trinidad."
+      ],
+      [
+        "Walk through the open courtyards and respect signs that reserve areas for worship.",
+        "Dumaan sa mga bukas na patyo at igalang ang mga karatulang nagtatakda ng lugar para sa pagsamba."
+      ]
+    ]
+  },
+  "colors-of-stobosa": {
+    "focus": [
+      "The hillside artwork spans houses in Stonehill, Botiwtiw and Sadjap. From the public viewing side the colours connect across roofs and façades.",
+      "Saklaw ng likhang-sining sa dalisdis ang mga bahay sa Stonehill, Botiwtiw at Sadjap. Mula sa pampublikong tanawan, magkakadugtong ang kulay sa mga bubong at harapan."
+    ],
+    "steps": [
+      [
+        "Ask for the public viewing area in Barangay Balili.",
+        "Itanong ang pampublikong tanawan sa Barangay Balili."
+      ],
+      [
+        "View the whole slope from a safe public spot and keep residential lanes clear.",
+        "Pagmasdan ang buong dalisdis mula sa ligtas na pampublikong lugar at huwag humarang sa mga daanang tirahan."
+      ]
+    ]
+  }
+}
