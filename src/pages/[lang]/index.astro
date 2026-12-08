@@ -41,21 +41,21 @@ const cityName = ENTITY.city;
 const shortName = ENTITY.shortName;
 const fullName = ENTITY.fullName;
 
-const reviewsTitle = isEn ? 'Google Maps Ratings' : 'Mga Rating sa Google Maps';
+const reviewsTitle = isEn ? 'Google Maps Ratings' : 'Pangkalahatang Marka sa Google Maps';
 const reviewsSourceText = isEn
   ? 'Rating and review count synced from the Google Maps (Google Maps) aggregate rating · October 2026 · View all Google Maps reviews↗'
-  : 'Rating at bilang ng review na nakasabay sa aggregate rating ng Google Maps (Google Maps) · Oktubre 2026 · Tingnan ang lahat ng review sa Google Maps↗';
+  : 'Pangkalahatang marka at bilang ng mga pagsusuri mula sa Google Maps · Oktubre 2026 · Tingnan ang mga pagsusuri sa Google Maps ↗';
 const reviewsNote = isEn
   ? 'Synced from the Google Maps aggregate rating, synced October 2026; copyright belongs to the original authors and Google Maps.'
-  : 'Nakasabay sa aggregate rating ng Google Maps, petsa ng pag-sync: Oktubre 2026; ang karapatang-ari ay nananatili sa orihinal na may-akda at sa Google Maps.';
-const reviewsCta = isEn ? 'View all reviews on Google Maps' : 'Tingnan ang lahat ng review sa Google Maps';
+  : 'Mula sa pangkalahatang marka ng Google Maps noong Oktubre 2026. Nananatili ang karapatang-ari sa mga orihinal na may-akda at sa Google Maps.';
+const reviewsCta = isEn ? 'View all reviews on Google Maps' : 'Tingnan ang lahat ng pagsusuri sa Google Maps';
 const sourcesTitle = isEn ? 'Sources & References' : 'Mga Pinagmumulan ng Impormasyon';
 const sourcesIntro = isEn
   ? 'The content of this page is drawn from public and official references. Below is the full list of sources, sync dates, and copyright notices.'
   : 'Ang nilalaman ng pahinang ito ay nagmula sa mga pampubliko at opisyal na sanggunian. Nasa ibaba ang kumpletong listahan ng mga pinagmumulan, petsa ng pag-sync, at mga paunawa sa karapatang-ari.';
 
 const breadcrumbItems = [
-  { label: isEn ? 'Home' : 'Home', href: `/${currentLang}/` },
+  { label: t('breadcrumb_root'), href: `/${currentLang}/` },
   { label: countryName, href: null },
   { label: ENTITY.province, href: null },
   { label: ENTITY.cityLong, href: null },
@@ -151,7 +151,7 @@ const breadcrumbItems = [
   </section>
 
   <!-- ======= BREADCRUMB / ENTITY HIERARCHY ======= -->
-  <nav aria-label="Breadcrumb" class="bg-cold-50 border-b border-cold-100">
+  <nav aria-label={isEn ? 'Breadcrumb' : 'Landas ng nabigasyon'} class="bg-cold-50 border-b border-cold-100">
     <div class="container-page py-3">
       <ol class="flex flex-wrap items-center gap-1.5 text-xs text-cold-500">
         {breadcrumbItems.map((item, i) => (
@@ -644,7 +644,7 @@ const breadcrumbItems = [
           <p class="text-sm text-cold-600 leading-relaxed mt-1">
             {isEn
               ? 'A new forest-trail and plant-display attraction right beside the Botanical Garden. Learn how it connects, its opening date, and the shared entrance & fees.'
-              : 'Isang bagong atraksyon na may forest trails at plant displays sa tabi ng Botanical Garden. Alamin ang koneksyon, petsa ng pagbukas, at entrance at bayad.'}
+              : 'May mga landas sa gubat at eksibit ng mga halaman sa tabi ng Botanical Garden. Alamin ang petsa ng pagbubukas, ang iisang pasukan at ang bayad.'}
           </p>
         </div>
         <span class="inline-flex items-center gap-2 rounded-xl bg-pine-600 group-hover:bg-pine-700 px-5 py-3 text-sm font-semibold text-white transition-all duration-300 group-hover:-translate-y-0.5 shrink-0">

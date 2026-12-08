@@ -43,12 +43,12 @@ const en = {
 };
 
 const tl = {
-  title: 'Mga Setting ng Cookie',
+  title: 'Mga kagustuhan sa cookie',
   description: 'Pamahalaan ang iyong mga kagustuhan sa cookie para sa Baguio Botanical Garden Gabay.',
   intro: 'Ang website na ito ay gumagamit ng kaunting cookies sa pamamagitan ng Google Analytics 4 upang maunawaan ang trapiko ng site at mapabuti ang iyong karanasan. Hindi kami gumagamit ng cookies para sa advertising, tracking, o profiling.',
   ga4: {
     title: 'Google Analytics 4 (GA4)',
-    description: 'Ang GA4 ay nangongolekta ng anonymous at aggregated na data tungkol sa mga pagbisita sa website — page views, tinatayang heyograpikong rehiyon, uri ng browser at device, at referral sources. Walang personally identifiable information ang kinokolekta.',
+    description: 'Nangangalap ang GA4 ng pinagsama-samang datos tungkol sa mga pagbisita sa website, kabilang ang bilang ng pagtingin sa pahina, tinatayang rehiyon, uri ng browser at aparato, at pinagmulan ng pagbisita. Walang kinokolektang impormasyong maaaring gamitin upang makilala ang isang tao.',
     cookies: 'Mga cookies na ginagamit: _ga, _ga_<container-id> (first-party, hanggang 24 na buwan)',
     purpose: 'Layunin: Basic site analytics upang mapabuti ang nilalaman at ayusin ang mga isyu',
   },
@@ -75,7 +75,7 @@ const t = currentLang === 'en' ? en : tl;
 ---
 
 <BaseLayout
-  title={currentLang === 'en' ? 'Cookie Settings — Baguio Botanical Garden Guide' : 'Mga Setting ng Cookie — Baguio Botanical Garden Gabay'}
+  title={currentLang === 'en' ? 'Cookie Settings — Baguio Botanical Garden Guide' : 'Mga kagustuhan sa cookie — Baguio Botanical Garden Gabay'}
   description={currentLang === 'en' ? en.description : tl.description}
   lang={currentLang}
   noindex={true}

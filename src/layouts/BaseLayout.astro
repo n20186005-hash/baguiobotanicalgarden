@@ -90,7 +90,7 @@ const attractionSchema = {
   additionalProperty: [
     {
       '@type': 'PropertyValue',
-      name: isEn ? 'Adult entrance fee (non-resident)' : 'Bayad sa pagpasok (matanda, non-resident)',
+      name: isEn ? 'Adult entrance fee (non-resident)' : 'Bayad sa pagpasok (nasa hustong gulang na hindi residente)',
       value: 'PHP 110',
     },
     {
@@ -100,7 +100,7 @@ const attractionSchema = {
     },
     {
       '@type': 'PropertyValue',
-      name: isEn ? 'Child entrance fee (non-resident, 12 & below)' : 'Bayad sa pagpasok (bata, non-resident, 12 pababa)',
+      name: isEn ? 'Child entrance fee (non-resident, 12 & below)' : 'Bayad sa pagpasok (batang hindi residente, 12 taong gulang pababa)',
       value: 'PHP 27.50',
     },
     {
@@ -155,7 +155,7 @@ const breadcrumbSchema = {
   '@type': 'BreadcrumbList',
   '@id': `${siteUrl}/#breadcrumb`,
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: isEn ? 'Home' : 'Home', item: `${siteUrl}/` },
+    { '@type': 'ListItem', position: 1, name: isEn ? 'Home' : 'Pangunahing pahina', item: `${siteUrl}/` },
     { '@type': 'ListItem', position: 2, name: countryName },
     { '@type': 'ListItem', position: 3, name: ENTITY.province },
     { '@type': 'ListItem', position: 4, name: ENTITY.cityLong },

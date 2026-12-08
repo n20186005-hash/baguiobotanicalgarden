@@ -1,7 +1,7 @@
 import type { NavSection } from '../consts';
 
 export const languages: Record<string, string> = {
-  tl: 'Tagalog',
+  tl: 'Filipino',
   en: 'English',
 };
 
@@ -14,7 +14,7 @@ export const ui = {
     siteTitle: 'Baguio Botanical Garden (Baguio) — Kumpletong Gabay sa Bisita at Lokasyon',
     siteDescription:
       'Ang komprehensibong gabay sa Baguio Botanical Garden: kasaysayan, mga themed garden, kultura ng Igorot, oras ng pagbisita, transportasyon, paradahan, at praktikal na impormasyon.',
-    nav_home: 'Home',
+    nav_home: 'Pangunahing pahina',
     nav_about: 'Tungkol',
     nav_keyInfo: 'Mabilis na Impormasyon',
     nav_history: 'Kasaysayan at Alamat',
@@ -33,7 +33,7 @@ export const ui = {
     hero_rating: '4.5 (8,370 na review)',
     hero_location: 'Leonard Wood Road, Baguio City',
     // Reviews & sources
-    reviews_section: 'Mga Review mula sa Google Maps',
+    reviews_section: 'Mga pagsusuri mula sa Google Maps',
     reviews_source_line:
       'Rating at bilang ng review na nakasabay sa aggregate rating ng Google Maps (Google Maps) · Oktubre 2026 · Tingnan ang lahat ng review sa Google Maps↗',
     reviews_note:
@@ -43,7 +43,7 @@ export const ui = {
     sources_section: 'Mga Pinagmumulan ng Impormasyon',
     sources_p1:
       'Ang nilalaman ng pahinang ito ay nagmula sa mga pampubliko at opisyal na sanggunian. Nasa ibaba ang kumpletong listahan ng mga pinagmumulan, petsa ng pag-sync, at mga paunawa sa karapatang-ari.',
-    breadcrumb_root: 'Home',
+    breadcrumb_root: 'Pangunahing pahina',
     // Key Info
     keyinfo_section: 'Mabilis na Impormasyon',
     // About
@@ -92,7 +92,7 @@ export const ui = {
     // Footer
     footer_privacy: 'Patakaran sa Privacy',
     footer_terms: 'Mga Tuntunin ng Serbisyo',
-    footer_cookie: 'Mga Setting ng Cookie',
+    footer_cookie: 'Mga kagustuhan sa cookie',
     footer_disclaimer_line1: 'Isang independiyenteng, hindi pangkomersyal na proyektong pang-impormasyon para sa mga turista.',
     footer_disclaimer_line2: 'Ang impormasyon ay sinuri at inihambing sa mga pampublikong sanggunian mula sa Baguio City Tourism Office, DOT-CAR, at opisyal na website ng Lungsod ng Baguio.',
     footer_copyright: '© {year} Baguio Botanical Garden Gabay. Lahat ng karapatan ay nakalaan.',

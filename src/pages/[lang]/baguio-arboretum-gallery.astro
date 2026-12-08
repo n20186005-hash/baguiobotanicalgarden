@@ -55,7 +55,7 @@ const filContent = {
     'Ang Arboretum Gallery ay nasa tabi ng Botanical Garden sa Leonard Wood Road, kaya madaling pagsamahin ang dalawa sa isang pagbisita. Ang parehong bayad para 2026 ng Botanical Garden ang ipinapakita (₱110 para sa mga nasa hustong gulang na hindi residente, ₱55 para sa mga residente ng Baguio, ₱27.50 para sa mga batang hindi residente na 12 pababa, libre ang mga batang 3 pababa). Magdala ng perang pambayad at tingnan ang nakapaskil na presyo sa pasukan.',
   gettingHeading: 'Paano pumunta',
   gettingBody:
-    'Mula sa pasukan ng Botanical Garden sa Leonard Wood Road, ang Arboretum Gallery ay maikling lakarin lamang. Mula sa sentro ng Baguio (Burnham Park / Session Road), sumakay ng taxi o ride-hailing (5–10 minuto) o jeepney papuntang Wright Park / The Mansion, na dumadaan sa Leonard Wood Road. Ang paglakad mula Session Road ay humigit-kumulang 20–25 minuto paakyat.',
+    'Mula sa pasukan ng Botanical Garden sa Leonard Wood Road, ang Arboretum Gallery ay maikling lakarin lamang. Mula sa sentro ng Baguio (Burnham Park / Session Road), sumakay ng taksi o magpatawag ng sasakyan (5–10 minuto) o jeepney papuntang Wright Park / The Mansion, na dumadaan sa Leonard Wood Road. Ang paglakad mula Session Road ay humigit-kumulang 20–25 minuto paakyat.',
   backLabel: 'Bumalik sa gabay ng Botanical Garden',
   relatedHeading: 'Nasa Leonard Wood Road din',
 };
@@ -115,9 +115,9 @@ const faqs: FaqItem[] = [
   },
   {
     qEn: 'How is the Arboretum Gallery connected to the Botanical Garden?',
-    qFil: 'Paano ikinokonekta ang Arboretum Gallery sa Botanical Garden?',
+    qFil: 'Paano pumunta sa Arboretum Gallery mula sa Botanical Garden?',
     aEn: 'They sit next to each other on Leonard Wood Road, so visitors can combine both in a single trip. The same 2026 Botanical Garden entrance fees apply.',
-    aFil: 'Magkatabi sila sa Leonard Wood Road, kaya maaaring pagsamahin ang dalawa sa iisang biyahe. Ang parehong bayad para 2026 ng Botanical Garden ang ipinapakita.',
+    aFil: 'Magkatabi sila sa Leonard Wood Road, kaya maaaring pagsamahin ang dalawa sa iisang biyahe. Iisang bayad sa pagpasok ang saklaw ng dalawang pasyalan.',
   },
 ];
 ---
@@ -134,8 +134,8 @@ const faqs: FaqItem[] = [
 >
   <div class="section-padding">
     <div class="container-page max-w-3xl">
-      <nav aria-label="Breadcrumb" class="mb-8 text-xs text-cold-500">
-        <a href={`/${currentLang}/`} class="hover:text-pine-700 transition-colors">{isEn ? 'Home' : 'Home'}</a>
+      <nav aria-label={isEn ? 'Breadcrumb' : 'Landas ng nabigasyon'} class="mb-8 text-xs text-cold-500">
+        <a href={`/${currentLang}/`} class="hover:text-pine-700 transition-colors">{isEn ? 'Home' : 'Pangunahing pahina'}</a>
         <span class="mx-1.5" aria-hidden="true">/</span>
         <span class="font-semibold text-pine-800">{content.h1}</span>
       </nav>
