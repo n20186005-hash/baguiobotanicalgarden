@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
-import { nearbyAreas, places } from '../../../data/baguio-nearby';
+import { laTrinidadRoute, nearbyAreas, places } from '../../../data/baguio-nearby';
 import { defaultLang, languages, type Lang } from '../../../i18n/ui';
 
 export function getStaticPaths() {
@@ -20,8 +20,9 @@ const description = isEn
       <a class="text-sm font-semibold text-pine-700 underline" href={`/${lang}/`}>Baguio Botanical Garden</a>
       <h1 class="section-heading mt-4">{title}</h1>
       <p class="section-subheading">{description}</p>
-      <div class="mt-6">
+      <div class="mt-6 flex flex-wrap gap-x-5 gap-y-2">
         <a class="text-pine-700 font-semibold underline" href={`/${lang}/baguio-arboretum-gallery/`}>Baguio Arboretum Gallery</a>
+        <a class="text-pine-700 font-semibold underline" href={`/${lang}/nearby/${laTrinidadRoute}/`}>{isEn ? 'La Trinidad half-day itinerary' : 'Kalahating araw na ruta sa La Trinidad'}</a>
       </div>
       {Object.entries(nearbyAreas).map(([area, labels]) => (
         <section class="mt-10">

@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { SITE } from '../../../consts';
-import { nearbyAreas, placeMap, places, type NearbyPlace } from '../../../data/baguio-nearby';
+import { laTrinidadRoute, laTrinidadStops, mapQuery, nearbyAreas, placeMap, places, type NearbyPlace } from '../../../data/baguio-nearby';
 import { languages, type Lang } from '../../../i18n/ui';
 
 export function getStaticPaths() {
@@ -16,15 +16,20 @@ const { place } = Astro.props;
 const lang = Astro.params.lang as Lang;
 const isEn = lang === 'en';
 const locale = isEn ? 0 : 1;
-const map = placeMap(place.name, place.address);
+const query = mapQuery(place);
+const map = place.mapQuery
+  ? 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(query)
+  : placeMap(place.name, place.address);
 const copy = place.copy[locale];
 const directions = 'https://www.google.com/maps/dir/?api=1&origin=' +
   encodeURIComponent('Baguio Botanical Garden, Leonard Wood Road, Baguio City') +
-  '&destination=' + encodeURIComponent(place.name + ', ' + place.address);
+  '&destination=' + encodeURIComponent(query);
 const durationNote = isEn ? 'Allow extra time when the roads are busy or when visiting during a city event.' : 'Maglaan ng dagdag na oras kapag matrapik o may kaganapan sa lungsod.';
 const area = nearbyAreas[place.area as keyof typeof nearbyAreas][locale];
 const directory = `/${lang}/nearby/`;
-const related = places.filter(other => other.area === place.area && other.slug !== place.slug).slice(0, 3);
+const onLaTrinidadRoute = laTrinidadStops.includes(place.slug);
+const related = places.filter(other => other.slug !== place.slug &&
+  (onLaTrinidadRoute ? laTrinidadStops.includes(other.slug) : other.area === place.area)).slice(0, 3);
 const address = place.address;
 const title = isEn ? `${place.name} visitor guide and map` : `${place.name} — Gabay sa pagbisita at mapa`;
 const access = place.area === 'province'
@@ -37,14 +42,14 @@ const faqs = isEn
   ? [
       [`Where is ${place.name}?`, address],
       ['What should I do first?', copy],
-      ['How can I get there from the Botanical Garden?', access],
+      place.visit ? ['Which entrance should I use?', place.visit.entry[locale]] : ['How can I get there from the Botanical Garden?', access],
       ['What else can I visit in the area?', related.map(other => other.name).join(', ') + '.'],
       ['Where can I find directions and visitor reviews?', 'Open the Google Maps link on this page and select the listing for this address.'],
     ]
   : [
       [`Nasaan ang ${place.name}?`, address],
       ['Ano ang magandang unahin?', copy],
-      ['Paano makarating mula sa Botanical Garden?', access],
+      place.visit ? ['Aling pasukan ang dapat kong gamitin?', place.visit.entry[locale]] : ['Paano makarating mula sa Botanical Garden?', access],
       ['Ano pa ang maaaring bisitahin sa lugar?', related.map(other => other.name).join(', ') + '.'],
       ['Saan makikita ang direksiyon at mga pagsusuri ng bisita?', 'Buksan ang Google Maps sa pahinang ito at piliin ang tala para sa mismong tirahan.'],
     ];
@@ -84,7 +89,8 @@ const schema = {
       <div class="mt-8 space-y-6">
         <section class="card p-6">
           <h2 class="text-xl font-bold text-pine-950">{labels.about}</h2>
-          {place.manager && <p class="mt-2"><strong>{labels.manager}</strong> · {place.manager}</p>}
+          {place.visit && <p class="mt-2 leading-relaxed">{place.visit.about[locale]}</p>}
+          {place.manager && !place.visit && <p class="mt-2"><strong>{labels.manager}</strong> · {place.manager}</p>}
           <p class="mt-3 leading-relaxed">{copy}</p>
         </section>
         <section class="card p-6">
@@ -95,13 +101,25 @@ const schema = {
             {place.hours && <div><dt class="font-semibold">{labels.hours}</dt><dd>{place.hours[locale]}</dd></div>}
             {place.fee && <div><dt class="font-semibold">{labels.fee}</dt><dd>{place.fee[locale]}</dd></div>}
           </dl>
-          <p class="mt-4"><a class="underline text-pine-700" href={place.source}>{labels.source}</a></p>
+          {place.visit ? (
+            <ul class="mt-4 space-y-1" aria-label={labels.source}>
+              {place.visit.sources.map(source => <li><a class="underline text-pine-700" href={source.url}>{source.name}</a></li>)}
+            </ul>
+          ) : <p class="mt-4"><a class="underline text-pine-700" href={place.source}>{labels.source}</a></p>}
         </section>
         <section class="card p-6">
           <h2 class="text-xl font-bold text-pine-950">{labels.transport}</h2>
-          <p class="mt-3 leading-relaxed">{access} {durationNote}</p>
+          <p class="mt-3 leading-relaxed">{place.visit?.entry[locale] ?? access} {durationNote}</p>
           <a class="mt-3 inline-block underline text-pine-700" href={directions}>{isEn ? 'Directions from the Botanical Garden' : 'Direksiyon mula sa Botanical Garden'}</a>
         </section>
+        {place.visit && (
+          <section class="card p-6">
+            <h2 class="text-xl font-bold text-pine-950">{isEn ? 'Walking route' : 'Ruta ng paglalakad'}</h2>
+            <ol class="list-decimal pl-6 mt-3 space-y-2">
+              {place.visit.steps.map(step => <li>{step[locale]}</li>)}
+            </ol>
+          </section>
+        )}
         <section class="card p-6">
           <h2 class="text-xl font-bold text-pine-950">{isEn ? 'Where to take photos' : 'Saan kukuha ng larawan'}</h2>
           <p class="mt-3 leading-relaxed">{place.photoTip[locale]}</p>
@@ -130,6 +148,7 @@ const schema = {
           <h2 class="text-xl font-bold text-pine-950">{labels.nearby}</h2>
           <ul class="mt-3 space-y-2">
             {related.map(other => <li><a class="underline text-pine-700" href={`${directory}${other.slug}/`}>{other.name}</a></li>)}
+            {onLaTrinidadRoute && <li><a class="underline text-pine-700" href={`${directory}${laTrinidadRoute}/`}>{isEn ? 'La Trinidad half-day itinerary' : 'Kalahating araw na ruta sa La Trinidad'}</a></li>}
             <li><a class="underline text-pine-700" href={directory}>{labels.directory}</a></li>
           </ul>
         </section>

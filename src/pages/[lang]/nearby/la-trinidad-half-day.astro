@@ -1,0 +1,112 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { SITE } from '../../../consts';
+import { laTrinidadStops, mapQuery, places } from '../../../data/baguio-nearby';
+import { languages, type Lang } from '../../../i18n/ui';
+
+export function getStaticPaths() {
+  return Object.keys(languages).map(lang => {
+    const stops = laTrinidadStops.map(slug => {
+      const place = places.find(candidate => candidate.slug === slug);
+      if (!place?.visit || !place.photo) throw new Error(`Missing La Trinidad itinerary details for ${slug}`);
+      return { ...place, visit: place.visit, photo: place.photo };
+    });
+    return { params: { lang }, props: { stops } };
+  });
+}
+
+const lang = Astro.params.lang as Lang;
+const isEn = lang === 'en';
+const locale = isEn ? 0 : 1;
+const directory = `/${lang}/nearby/`;
+const { stops } = Astro.props;
+const [farm, yangbew, kalugong] = stops;
+const content = isEn ? {
+  title: 'La Trinidad half-day itinerary: Strawberry Farm and Tawang',
+  intro: 'Start among the strawberry fields in Betag, take a ride to Tawang and choose one of two walks: the grassy ridge of Mount Yangbew or the limestone paths at Mount Kalugong Cultural Village.',
+  summary: 'Allow around four hours from the farm through your return pickup. Add the journey from and back to Baguio separately.',
+  start: 'Start in Betag',
+  farm: 'Spend about 45–60 minutes at the farm. Ask the growers about picking before heading into the rows. If picking is unavailable, shop at the visitor stalls and leave more time for the hill.',
+  transfer: 'Transfer to Tawang by road',
+  road: 'Arrange a car or taxi and agree on your return pickup before setting out. Give the driver the gate for the hill you choose. The Yangbew trailhead uses Ambiong–Lubas–Tawang Road. The Cultural Village uses the Kalugong Road approach from Barangay Cruz.',
+  choose: 'Choose one hill',
+  yangbew: 'Choose Yangbew for a sustained uphill walk and open grassland. Reserve 90–120 minutes for the walk and stops. Descend to the same Tawang trailhead for pickup.',
+  kalugong: 'Choose Kalugong for a visit focused on limestone and pine-shaded grounds. Allow 60–90 minutes at the village and return to its own gate for pickup.',
+  directions: 'Directions from the Strawberry Farm',
+  detail: 'Read the visitor guide',
+  return: 'Return to the valley',
+  end: 'Finish at the pickup point you agreed on and take the road back to La Trinidad town centre. If the hill paths are wet or visibility is poor, spend the morning at the farm and stay in the valley.',
+  directory: 'Nearby places',
+} : {
+  title: 'Kalahating araw sa La Trinidad: Strawberry Farm at Tawang',
+  intro: 'Magsimula sa taniman ng presa sa Betag, sumakay patungong Tawang at pumili ng isang lalakaran: ang madamong gulod ng Mount Yangbew o ang mga landas sa batong-apog ng Mount Kalugong Cultural Village.',
+  summary: 'Maglaan ng humigit-kumulang apat na oras mula sa sakahan hanggang sa pagsundo para sa balik na biyahe. Maglaan ng hiwalay na oras sa pagbiyahe mula at pabalik sa Baguio.',
+  start: 'Magsimula sa Betag',
+  farm: 'Maglaan ng mga 45–60 minuto sa sakahan. Magtanong sa magsasaka tungkol sa pamimitas bago pumasok sa mga hanay. Kung walang pamimitas, bumili sa mga puwesto para sa bisita at maglaan ng mas maraming oras sa burol.',
+  transfer: 'Sumakay patungong Tawang',
+  road: 'Mag-ayos ng kotse o taksi at magkasundo sa lugar ng sundo bago lumakad. Sabihin sa drayber kung aling pasukan ang sadya. Nasa Ambiong–Lubas–Tawang Road ang pasukan ng landas sa Yangbew. Sa Kalugong Road mula sa Barangay Cruz naman ang daan sa Cultural Village.',
+  choose: 'Pumili ng isang burol',
+  yangbew: 'Piliin ang Yangbew para sa tuloy-tuloy na akyatin at maluwang na damuhan. Maglaan ng 90–120 minuto sa lakad at mga paghinto. Bumaba sa parehong pasukan sa Tawang para sa sundo.',
+  kalugong: 'Piliin ang Kalugong para sa batong-apog at bakurang lilim ng mga pino. Maglaan ng 60–90 minuto sa nayon at bumalik sa tarangkahan nito para sa sundo.',
+  directions: 'Direksiyon mula sa Strawberry Farm',
+  detail: 'Basahin ang gabay sa pagbisita',
+  return: 'Bumalik sa lambak',
+  end: 'Magtapos sa napagkasunduang lugar ng sundo at bumalik sa sentro ng La Trinidad sa pamamagitan ng kalsada. Kung basa ang mga landas o malabo ang tanaw, magpalipas ng umaga sa sakahan at manatili sa lambak.',
+  directory: 'Mga kalapit na pasyalan',
+};
+
+const branches = [
+  { place: yangbew, body: content.yangbew },
+  { place: kalugong, body: content.kalugong },
+];
+const directions = (destination: string) =>
+  'https://www.google.com/maps/dir/?api=1&origin=' + encodeURIComponent(mapQuery(farm)) +
+  '&destination=' + encodeURIComponent(destination) + '&travelmode=driving';
+---
+<BaseLayout title={content.title} description={content.intro} lang={lang} gardenPage={false} ogImage={SITE.siteUrl + farm.photo.url}>
+  <article class="section-padding">
+    <div class="container-page max-w-3xl">
+      <nav class="mb-6 text-sm" aria-label={content.directory}>
+        <a class="underline text-pine-700" href={directory}>{content.directory}</a>
+      </nav>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-pine-950 tracking-tight">{content.title}</h1>
+      <p class="mt-4 leading-relaxed">{content.intro}</p>
+      <p class="mt-3 text-cold-600">{content.summary}</p>
+      <figure class="mt-6">
+        <img class="block w-full rounded-2xl" src={farm.photo.url} alt={isEn ? 'Strawberries at La Trinidad Strawberry Farm' : 'Mga presa sa Strawberry Farm ng La Trinidad'} />
+        <figcaption class="mt-2 text-xs text-cold-600"><a href={farm.photo.source} class="underline">{farm.photo.credit}</a></figcaption>
+      </figure>
+      <ol class="mt-8 space-y-5">
+        <li class="card p-6">
+          <h2 class="text-xl font-bold text-pine-950">1. {content.start}</h2>
+          <p class="mt-3 leading-relaxed">{content.farm}</p>
+          <a class="mt-3 inline-block underline text-pine-700" href={`${directory}${farm.slug}/`}>{farm.name}</a>
+        </li>
+        <li class="card p-6">
+          <h2 class="text-xl font-bold text-pine-950">2. {content.transfer}</h2>
+          <p class="mt-3 leading-relaxed">{content.road}</p>
+        </li>
+        <li class="card p-6">
+          <h2 class="text-xl font-bold text-pine-950">3. {content.choose}</h2>
+          <div class="mt-4 space-y-6">
+            {branches.map(({ place, body }) => (
+              <section>
+                <h3 class="font-bold text-pine-950">{place.name}</h3>
+                <p class="mt-2 leading-relaxed">{body}</p>
+                <p class="mt-2 text-sm text-cold-600">{place.visit.entry[locale]}</p>
+                <div class="mt-3 flex flex-wrap gap-x-5 gap-y-2">
+                  <a class="underline text-pine-700" href={`${directory}${place.slug}/`}>{content.detail}</a>
+                  <a class="underline text-pine-700" href={directions(mapQuery(place))}>{content.directions}</a>
+                </div>
+              </section>
+            ))}
+          </div>
+        </li>
+        <li class="card p-6">
+          <h2 class="text-xl font-bold text-pine-950">4. {content.return}</h2>
+          <p class="mt-3 leading-relaxed">{content.end}</p>
+        </li>
+      </ol>
+    </div>
+  </article>
+</BaseLayout>

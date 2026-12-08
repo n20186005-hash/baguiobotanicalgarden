@@ -712,7 +712,7 @@
     "slug": "la-trinidad-strawberry-farm",
     "name": "La Trinidad Strawberry Farm",
     "area": "province",
-    "address": "Betag, La Trinidad, Benguet",
+    "address": "Visitor stalls, Barangay Betag, La Trinidad, Benguet",
     "copy": [
       "Ask a grower whether picking is available and agree on the price before entering a plot. Stay on paths between the strawberry beds.",
       "Tanungin ang magsasaka kung maaaring mamitas at alamin ang presyo bago pumasok sa taniman. Manatili sa mga daanan sa pagitan ng mga tanim na presa."
@@ -726,6 +726,157 @@
     "photoTip": [
       "With a grower’s permission, frame the planting rows from the path, or photograph fruit at a stall if picking is unavailable.",
       "Kung pumayag ang magsasaka, kunan ang mga hanay ng pananim mula sa landas o ang mga bunga sa puwesto kung walang pamimitas."
-    ]
+    ],
+    "manager": "Benguet State University",
+    "mapQuery": "La Trinidad Strawberry Farm, Betag, La Trinidad, Benguet",
+    "visit": {
+      "entry": [
+        "Ask for the strawberry farm visitor stalls in Betag near Benguet State University. From the stalls, go to the plot indicated by the grower.",
+        "Magpababa sa mga puwesto para sa bisita ng Strawberry Farm sa Betag, malapit sa Benguet State University. Mula roon, pumunta sa tanimang ituturo ng magsasaka."
+      ],
+      "about": [
+        "Benguet State University owns the farmland and leases plots to strawberry growers. Individual growers handle picking and sales on their own plots.",
+        "Pag-aari ng Benguet State University ang lupang sakahan at inuupahan ng mga nagtatanim ng presa ang mga lote. Ang bawat magsasaka ang nangangasiwa sa pamimitas at bentahan sa sariling taniman."
+      ],
+      "steps": [
+        [
+          "Start at the visitor stalls. Decide whether you want to buy fruit or pick it yourself.",
+          "Magsimula sa mga puwesto para sa bisita. Magpasya kung bibili ng presa o mamimitas mismo."
+        ],
+        [
+          "Ask the grower which rows are available for picking and settle the price first.",
+          "Itanong sa magsasaka kung aling mga hanay ang puwedeng pagmitasan at magkasundo muna sa presyo."
+        ],
+        [
+          "Return to the stalls to meet your driver before heading to Tawang.",
+          "Bumalik sa mga puwesto upang tagpuin ang drayber bago tumuloy sa Tawang."
+        ]
+      ],
+      "sources": [
+        {
+          "name": "Philippine News Agency",
+          "url": "https://www.pna.gov.ph/articles/1195315"
+        },
+        {
+          "name": "Benguet Provincial Tourism",
+          "url": "https://tourism.benguet.gov.ph/tourist_spots/la-trinidads-strawberry-farm/"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "mount-yangbew",
+    "name": "Mount Yangbew",
+    "area": "province",
+    "address": "FJ22+RVC, Ambiong–Lubas–Tawang Road, Barangay Tawang, La Trinidad, Benguet",
+    "mapQuery": "Mt. Yangbew - Entrance, FJ22+RVC, La Trinidad, Benguet",
+    "copy": [
+      "Start at the Tawang trail entrance for a walk up to an open, grassy ridge overlooking La Trinidad Valley. Make it the main walking stop of the morning and allow time to descend by the same trail.",
+      "Magsimula sa pasukan sa Tawang at umakyat sa madamong gulod na tanaw ang Lambak ng La Trinidad. Gawin itong pangunahing lakaran sa umaga at maglaan ng oras para bumaba sa parehong landas."
+    ],
+    "source": "https://taiwania.ntu.edu.tw/pdf/tai.2025.70.156.pdf#page=7",
+    "manager": "Barangay Tawang",
+    "photo": {
+      "url": "/nearby/mount-yangbew.webp",
+      "credit": "Jovial Wanderer",
+      "source": "https://www.jovialwanderer.com/2017/02/hiking-in-la-trinidad-mt-yangbew.html"
+    },
+    "photoTip": [
+      "From the established summit path, frame the grass-covered ridge in the foreground and the valley beyond.",
+      "Mula sa itinakdang landas sa tuktok, isama sa larawan ang madamong gulod sa harapan at ang lambak sa likuran."
+    ],
+    "visit": {
+      "entry": [
+        "Use the signed Mt. Yangbew entrance on Ambiong–Lubas–Tawang Road. Show the driver the entrance pin, FJ22+RVC, rather than the summit pin.",
+        "Dumaan sa pasukan ng Mt. Yangbew na may karatula sa Ambiong–Lubas–Tawang Road. Ipakita sa drayber ang pin ng pasukan, FJ22+RVC, sa halip na ang pin ng tuktok."
+      ],
+      "about": [
+        "Barangay Tawang sets the environmental fee for trail visitors. This open ridge is also known locally as Mt. Jambo. Check the posted access and fee at the entrance before starting.",
+        "Barangay Tawang ang nagtatakda ng bayaring pangkalikasan para sa mga bumibisita. Kilala rin ang maluwang na gulod na ito bilang Mt. Jambo. Tingnan ang nakapaskil na patakaran sa pagpasok at bayad bago umakyat."
+      ],
+      "steps": [
+        [
+          "Start at the Tawang entrance and arrange your pickup for the same point.",
+          "Magsimula sa pasukan sa Tawang at magtakda ng sundo sa parehong lugar."
+        ],
+        [
+          "Follow the established uphill path to the open ridge. Turn back if rain or poor visibility makes the route difficult.",
+          "Sundan ang itinakdang landas paakyat sa bukas na gulod. Bumalik kung mahirap nang sundan ang daan dahil sa ulan o malabong tanaw."
+        ],
+        [
+          "Return by the same path to Ambiong–Lubas–Tawang Road.",
+          "Bumaba sa parehong landas patungong Ambiong–Lubas–Tawang Road."
+        ]
+      ],
+      "sources": [
+        {
+          "name": "Taiwania / National Taiwan University",
+          "url": "https://taiwania.ntu.edu.tw/pdf/tai.2025.70.156.pdf#page=7"
+        },
+        {
+          "name": "Waze",
+          "url": "https://www.waze.com/live-map/directions/ph/car/la-trinidad/mt.-yangbew-entrance?to=place.ChIJ9yzMH_yjkTMRB8ClmmlP_pg"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "mount-kalugong",
+    "name": "Mount Kalugong Cultural Village",
+    "area": "province",
+    "address": "Kalugong Road via Barangay Cruz, Tayawan, Barangay Tawang, La Trinidad, Benguet",
+    "mapQuery": "Mount Kalugong Cultural Village entrance, Kalugong Road via Cruz, La Trinidad, Benguet",
+    "copy": [
+      "Spend the morning among pines and limestone formations overlooking La Trinidad Valley. The village grounds and valley views make a compact alternative to the Yangbew ridge hike.",
+      "Maglaan ng umaga sa pagitan ng mga pino at batong-apog na tanaw ang Lambak ng La Trinidad. Maaaring piliin ang bakuran ng nayon at mga tanawan bilang mas maikling lakad kaysa pag-akyat sa gulod ng Yangbew."
+    ],
+    "source": "https://www.sunstar.com.ph/amp/story/more-articles/la-trinidads-best-kept-secret",
+    "photo": {
+      "url": "/nearby/mount-kalugong.webp",
+      "credit": "Riley.ph",
+      "source": "https://riley.ph/benguet-mt-kalugong-and-camp-john-hay/"
+    },
+    "photoTip": [
+      "Frame the limestone in the foreground and the valley behind it from the level visitor area. Leave the exposed rock edges out of your walking route.",
+      "Isama sa harapan ng larawan ang batong-apog at ang lambak sa likuran mula sa patag na lugar ng mga bisita. Iwasang dumaan sa mga gilid ng batong may bangin."
+    ],
+    "visit": {
+      "entry": [
+        "Ask the driver for the Cultural Village gate via the uphill Kalugong Road approach from Barangay Cruz. Continue to the signed village entry rather than stopping at a different viewpoint along the road.",
+        "Sabihin sa drayber na sa tarangkahan ng Cultural Village dadaan sa paakyat na Kalugong Road mula sa Barangay Cruz. Tumuloy sa pasukan ng nayon na may karatula dahil may iba pang tanawan sa daan."
+      ],
+      "about": [
+        "The Cultural Village was developed on the Pablo family’s property. Follow the village gate staff’s instructions for admission and visitor access.",
+        "Itinayo ang Cultural Village sa lupain ng pamilyang Pablo. Sundin ang tagubilin ng kawani sa tarangkahan tungkol sa bayad at mga bahaging bukas sa bisita."
+      ],
+      "steps": [
+        [
+          "Start at the village gate to confirm which grounds are open and the posted admission fee.",
+          "Magsimula sa tarangkahan upang malaman kung aling bahagi ang bukas at magkano ang nakapaskil na bayad."
+        ],
+        [
+          "Walk through the pine-shaded grounds and look at the limestone from the visitor paths.",
+          "Maglakad sa bakurang lilim ng mga pino at pagmasdan ang batong-apog mula sa mga daanan ng bisita."
+        ],
+        [
+          "Return to the village gate for your pickup via Kalugong Road.",
+          "Bumalik sa tarangkahan ng nayon para sa sundo sa Kalugong Road."
+        ]
+      ],
+      "sources": [
+        {
+          "name": "SunStar Baguio",
+          "url": "https://www.sunstar.com.ph/amp/story/more-articles/la-trinidads-best-kept-secret"
+        },
+        {
+          "name": "Riley.ph",
+          "url": "https://riley.ph/benguet-mt-kalugong-and-camp-john-hay/"
+        },
+        {
+          "name": "Baguio & Benguet Travel Guide",
+          "url": "https://baguio-benguet.com/places/mount-kalugong-cultural-village/"
+        }
+      ]
+    }
   }
 ]
