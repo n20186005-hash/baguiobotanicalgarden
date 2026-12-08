@@ -23,7 +23,7 @@ const navItems = [
 ];
 
 const otherLang = lang === 'tl' ? 'en' : 'tl';
-const otherLangPath = `/${otherLang}/`;
+const otherLangPath = currentPath.replace('/' + lang + '/', '/' + otherLang + '/');
 const currentLangPath = `/${lang}/`;
 
 function isActive(id: string) {

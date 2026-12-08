@@ -1,6 +1,7 @@
 ---
-import { SITE, ENTITY, type FaqItem } from '../../consts';
-import { getLangFromUrl, type Lang } from '../../i18n/ui';
+import { SITE, type FaqItem } from '../../consts';
+import { type Lang } from '../../i18n/ui';
+import { placeMap } from '../../data/baguio-nearby';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
 export function getStaticPaths() {
@@ -14,18 +15,18 @@ const { lang } = Astro.params as { lang: string };
 const currentLang = lang as Lang;
 
 const enContent = {
-  title: 'Baguio Arboretum Gallery 2026: Opening Date, Entrance & Connection',
+  title: 'Baguio Arboretum Gallery 2026: Admission, Forest Walk & Map',
   description:
-    'The Baguio Arboretum Gallery is a new forest-trail and plant-display attraction beside the Botanical Garden. Opening October 19, 2026 — how it connects, entrance fees, and how to get there.',
+    'The Baguio Arboretum Gallery is a new forest-trail and plant-display attraction beside the Botanical Garden. Opened October 19, 2026 — how it connects, entrance fees, and how to get there.',
   ogDescription:
-    'A nearby Baguio attraction on Leonard Wood Road with forest trails, plant displays and bird content — opening October 19, 2026. Connection, entrance fees and directions.',
+    'A nearby Baguio attraction on Leonard Wood Road with forest trails, plant displays and bird content — opened October 19, 2026. Connection, entrance fees and directions.',
   h1: 'Baguio Arboretum Gallery',
   subheading: 'A new forest attraction next to the Botanical Garden',
   intro:
     'The Baguio Arboretum Gallery is a new attraction on Leonard Wood Road, directly beside the Baguio Botanical Garden. It features forest trails, plant displays, and bird-related content, and is designed to connect with a visit to the Botanical Garden.',
   openingHeading: 'Opening date',
   openingBody:
-    'As publicly announced, the Baguio Arboretum Gallery is scheduled to open to the public on October 19, 2026. Because this guide was prepared before that date, please confirm with the Baguio City Tourism Office or on-site that it is open before planning your visit.',
+    'The Baguio Arboretum opened to the public on October 19, 2026. Use the shared entrance on Leonard Wood Road and check city notices for current trail access.',
   feeHeading: 'Entrance fee & connection',
   feeBody:
     'The Arboretum Gallery sits right next to the Botanical Garden on Leonard Wood Road, so the two are easy to combine in one visit. The same 2026 Botanical Garden entrance fees apply (₱110 for non-resident adults, ₱55 for Baguio resident adults, ₱27.50 for non-resident children 12 and below, free for children 3 and below). Bring cash and confirm the current rate at the gate.',
@@ -37,18 +38,18 @@ const enContent = {
 };
 
 const filContent = {
-  title: 'Baguio Arboretum Gallery 2026: Petsa ng Pagbukas, Bayad at Koneksyon',
+  title: 'Baguio Arboretum Gallery 2026: Bayad, Landas sa Gubat at Mapa',
   description:
-    'Ang Baguio Arboretum Gallery ay isang bagong atraksyon na may forest trails at plant displays sa tabi ng Botanical Garden. Magbubukas Oktubre 19, 2026 — koneksyon, bayad, at paano pumunta.',
+    'Ang Baguio Arboretum Gallery ay isang bagong atraksyon na may forest trails at plant displays sa tabi ng Botanical Garden. Binuksan noong Oktubre 19, 2026 — koneksyon, bayad, at paano pumunta.',
   ogDescription:
-    'Isang kalapit na atraksyon sa Baguio sa Leonard Wood Road na may forest trails, plant displays at bird content — magbubukas Oktubre 19, 2026. Koneksyon, bayad, at direksyon.',
+    'Isang kalapit na atraksyon sa Baguio sa Leonard Wood Road na may forest trails, plant displays at bird content — binuksan noong Oktubre 19, 2026. Koneksyon, bayad, at direksyon.',
   h1: 'Baguio Arboretum Gallery',
   subheading: 'Isang bagong forest attraction sa tabi ng Botanical Garden',
   intro:
     'Ang Baguio Arboretum Gallery ay isang bagong atraksyon sa Leonard Wood Road, direktang nasa tabi ng Baguio Botanical Garden. Nagtatampok ito ng forest trails, plant displays, at bird-related content, at idinisenyo upang ikonekta sa pagbisita sa Botanical Garden.',
   openingHeading: 'Petsa ng pagbukas',
   openingBody:
-    'Ayon sa anunsyo, ang Baguio Arboretum Gallery ay nakatakdang magbukas sa publiko sa Oktubre 19, 2026. Dahil ang gabay na ito ay inihanda bago ang petsang iyon, mangyaring kumpirmahin sa Baguio City Tourism Office o sa site kung ito ay bukas bago iplano ang iyong pagbisita.',
+    'Binuksan sa publiko ang Baguio Arboretum noong Oktubre 19, 2026. Dumaan sa iisang pasukan sa Leonard Wood Road at tingnan sa mga abiso ng lungsod kung aling landas ang bukas.',
   feeHeading: 'Bayad sa pagpasok at koneksyon',
   feeBody:
     'Ang Arboretum Gallery ay nasa tabi ng Botanical Garden sa Leonard Wood Road, kaya madaling pagsamahin ang dalawa sa isang pagbisita. Ang parehong bayad para 2026 ng Botanical Garden ang ipinapakita (₱110 para sa mga matatandang non-resident, ₱55 para sa mga residente ng Baguio, ₱27.50 para sa mga batang non-resident na 12 pababa, libre ang mga batang 3 pababa). Magdala ng cash at kumpirmahin ang kasalukuyang rate sa gate.',
@@ -61,8 +62,33 @@ const filContent = {
 
 const content = currentLang === 'en' ? enContent : filContent;
 const isEn = currentLang === 'en';
+const address = 'Leonard Wood Road, Baguio City';
+const map = placeMap('Baguio Arboretum Gallery', address);
+const photo = '/nearby/baguio-arboretum-gallery.webp';
+const url = SITE.siteUrl + '/' + currentLang + '/baguio-arboretum-gallery/';
+const pageSchema = {
+  '@type': 'TouristAttraction',
+  '@id': url + '#attraction',
+  url,
+  name: content.h1,
+  address: { '@type': 'PostalAddress', streetAddress: address, addressCountry: 'PH' },
+  hasMap: map,
+  image: SITE.siteUrl + photo,
+};
 
 const faqs: FaqItem[] = [
+  {
+    qEn: 'Where do visitors enter the arboretum?',
+    qFil: 'Saan ang pasukan ng arboretum?',
+    aEn: 'Use the shared visitor entrance with Baguio Botanical Garden on Leonard Wood Road.',
+    aFil: 'Gamitin ang iisang pasukan ng arboretum at Baguio Botanical Garden sa Leonard Wood Road.',
+  },
+  {
+    qEn: 'What can I see along the forest walk?',
+    qFil: 'Ano ang makikita sa paglalakad sa gubat?',
+    aEn: 'Follow the wooded walkways and visit the gallery to learn about birds and plants of the Cordillera.',
+    aFil: 'Sundan ang mga daanan sa gubat at bisitahin ang galeriya upang makilala ang mga ibon at halaman ng Cordillera.',
+  },
   {
     qEn: 'What is the Baguio Arboretum Gallery?',
     qFil: 'Ano ang Baguio Arboretum Gallery?',
@@ -70,10 +96,10 @@ const faqs: FaqItem[] = [
     aFil: 'Ito ay isang bagong atraksyon sa Leonard Wood Road sa tabi ng Baguio Botanical Garden, na may forest trails, plant displays, at bird-related content. Ito ay hiwalay na lugar na mabuting iugnay sa pagbisita sa Botanical Garden.',
   },
   {
-    qEn: 'When does the Baguio Arboretum Gallery open?',
-    qFil: 'Kailan magbubukas ang Baguio Arboretum Gallery?',
-    aEn: 'It is scheduled to open to the public on October 19, 2026, as publicly announced. Confirm its actual status at the gate before visiting, since this guide was written beforehand.',
-    aFil: 'Ito ay nakatakdang magbukas sa publiko sa Oktubre 19, 2026, ayon sa anunsyo. Kumpirmahin ang aktwal na status nito sa gate bago pumunta, dahil ang gabay na ito ay isinulat nang maaga.',
+    qEn: 'When did the Baguio Arboretum Gallery open?',
+    qFil: 'Kailan binuksan ang Baguio Arboretum Gallery?',
+    aEn: 'The Baguio Arboretum opened to visitors on October 19, 2026.',
+    aFil: 'Binuksan ang Baguio Arboretum sa mga bisita noong Oktubre 19, 2026.',
   },
   {
     qEn: 'How is the Arboretum Gallery connected to the Botanical Garden?',
@@ -90,6 +116,9 @@ const faqs: FaqItem[] = [
   ogDescription={content.ogDescription}
   lang={currentLang}
   faqs={faqs}
+  gardenPage={false}
+  pageSchema={pageSchema}
+  ogImage={SITE.siteUrl + photo}
 >
   <div class="section-padding">
     <div class="container-page max-w-3xl">
@@ -106,7 +135,19 @@ const faqs: FaqItem[] = [
       <p class="text-cold-600 mt-3 leading-relaxed">{content.subheading}</p>
       <p class="text-cold-600 mt-4 leading-relaxed">{content.intro}</p>
 
+      <figure class="mt-6">
+        <img class="block w-full rounded-2xl" src={photo} alt={isEn ? 'Boardwalk through the trees at Baguio Arboretum' : 'Kahoy na daanan sa pagitan ng mga puno sa Baguio Arboretum'} decoding="async" />
+        <figcaption class="mt-2 text-xs text-cold-600"><a class="underline" href="https://www.pna.gov.ph/article/baguio-arboretum-to-open-to-public-oct-19">PIO Baguio / Philippine News Agency</a></figcaption>
+      </figure>
       <div class="mt-10 space-y-8">
+        <section class="card p-6">
+          <h2 class="text-lg font-bold text-pine-950">{isEn ? 'Basic information' : 'Pangunahing impormasyon'}</h2>
+          <dl class="mt-3 space-y-3">
+            <div><dt class="font-semibold">{isEn ? 'Managing authority' : 'Namamahala'}</dt><dd>City Environment and Parks Management Office (CEPMO), City Government of Baguio</dd></div>
+            <div><dt class="font-semibold">{isEn ? 'Shared entrance with the Botanical Garden' : 'Pasukang kasama ng Botanical Garden'}</dt><dd>{address}</dd></div>
+          </dl>
+          <a class="mt-3 inline-block underline text-pine-700" href="https://www.pna.gov.ph/article/baguio-arboretum-to-open-to-public-oct-19">{isEn ? 'City announcement via Philippine News Agency' : 'Anunsiyo ng lungsod sa Philippine News Agency'}</a>
+        </section>
         <div class="card p-6">
           <h2 class="text-lg font-bold text-pine-950 mb-2">{content.openingHeading}</h2>
           <p class="text-sm text-cold-600 leading-relaxed">{content.openingBody}</p>
@@ -121,6 +162,20 @@ const faqs: FaqItem[] = [
         </div>
       </div>
 
+      <section class="card p-6 mt-8">
+        <h2 class="text-lg font-bold text-pine-950">{isEn ? 'Map and visitor reviews' : 'Mapa at mga pagsusuri ng bisita'}</h2>
+        <a class="mt-3 inline-block underline text-pine-700" href={map}>{isEn ? 'Find Baguio Arboretum Gallery on Google Maps' : 'Hanapin ang Baguio Arboretum Gallery sa Google Maps'}</a>
+      </section>
+      <section class="card p-6 mt-8">
+        <h2 class="text-lg font-bold text-pine-950">{isEn ? 'Frequently asked questions' : 'Mga madalas itanong'}</h2>
+        {faqs.map(faq => (
+          <details class="mt-3">
+            <summary class="font-semibold cursor-pointer">{isEn ? faq.qEn : faq.qFil}</summary>
+            <p class="mt-2">{isEn ? faq.aEn : faq.aFil}</p>
+          </details>
+        ))}
+      </section>
+      <p class="mt-8"><a class="underline text-pine-700" href={`/${currentLang}/nearby/`}>{isEn ? 'Explore more nearby places' : 'Tuklasin ang iba pang kalapit na pasyalan'}</a></p>
       <div class="mt-12 pt-8 border-t border-cold-200">
         <a href={`/${currentLang}/`} class="inline-flex items-center gap-2 text-sm font-semibold text-pine-700 hover:text-pine-900 transition-colors">
           <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5m7-7l-7 7 7 7"/></svg>

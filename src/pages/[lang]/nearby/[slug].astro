@@ -1,0 +1,139 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { SITE } from '../../../consts';
+import { nearbyAreas, placeMap, places, type NearbyPlace } from '../../../data/baguio-nearby';
+import { languages, type Lang } from '../../../i18n/ui';
+
+export function getStaticPaths() {
+  return Object.keys(languages).flatMap(lang => places.map(place => ({
+    params: { lang, slug: place.slug },
+    props: { place },
+  })));
+}
+
+interface Props { place: NearbyPlace }
+const { place } = Astro.props;
+const lang = Astro.params.lang as Lang;
+const isEn = lang === 'en';
+const locale = isEn ? 0 : 1;
+const map = placeMap(place.name, place.address);
+const copy = place.copy[locale];
+const directions = 'https://www.google.com/maps/dir/?api=1&origin=' +
+  encodeURIComponent('Baguio Botanical Garden, Leonard Wood Road, Baguio City') +
+  '&destination=' + encodeURIComponent(place.name + ', ' + place.address);
+const durationNote = isEn ? 'Allow extra time when the roads are busy or when visiting during a city event.' : 'Maglaan ng dagdag na oras kapag matrapik o may kaganapan sa lungsod.';
+const area = nearbyAreas[place.area as keyof typeof nearbyAreas][locale];
+const directory = `/${lang}/nearby/`;
+const related = places.filter(other => other.area === place.area && other.slug !== place.slug).slice(0, 3);
+const address = place.address;
+const title = isEn ? `${place.name} visitor guide and map` : `${place.name} — Gabay sa pagbisita at mapa`;
+const access = place.area === 'province'
+  ? (isEn ? 'Plan this as a separate stop from central Baguio. Use the destination name and municipality when arranging a ride, then decide where to meet your return ride.' : 'Ilaan ito bilang hiwalay na hintuan mula sa sentro ng Baguio. Banggitin ang pangalan at munisipalidad sa pagsakay at magtakda ng tagpuan para sa balik na biyahe.')
+  : (isEn ? `Use ${address} as your drop-off reference. Check the walking route and grade before leaving the Botanical Garden on foot.` : `Gamitin ang ${address} bilang sanggunian sa pagpapababa. Tingnan ang ruta at tarik ng daan bago maglakad mula sa Botanical Garden.`);
+const labels = isEn
+  ? { directory: 'Nearby places', map: 'Open in Google Maps', about: 'About the visit', manager: 'Managed by', basics: 'Basic information', address: 'Address or access point', area: 'Area', hours: 'Opening hours', fee: 'Admission', transport: 'Getting there', nearby: 'Continue nearby', reviews: 'Visitor reviews', source: 'Visitor information', faq: 'Frequently asked questions', photo: 'Photo' }
+  : { directory: 'Mga kalapit na pasyalan', map: 'Buksan sa Google Maps', about: 'Tungkol sa pagbisita', manager: 'Pinamamahalaan ng', basics: 'Pangunahing impormasyon', address: 'Tirahan o pasukan', area: 'Lugar', hours: 'Oras ng pagbubukas', fee: 'Bayad sa pagpasok', transport: 'Paano makarating', nearby: 'Iba pang malapit na pasyalan', reviews: 'Mga pagsusuri ng bisita', source: 'Impormasyon sa pagbisita', faq: 'Mga madalas itanong', photo: 'Larawan' };
+const faqs = isEn
+  ? [
+      [`Where is ${place.name}?`, address],
+      ['What should I do first?', copy],
+      ['How can I get there from the Botanical Garden?', access],
+      ['What else can I visit in the area?', related.map(other => other.name).join(', ') + '.'],
+      ['Where can I find directions and visitor reviews?', 'Open the Google Maps link on this page and select the listing for this address.'],
+    ]
+  : [
+      [`Nasaan ang ${place.name}?`, address],
+      ['Ano ang magandang unahin?', copy],
+      ['Paano makarating mula sa Botanical Garden?', access],
+      ['Ano pa ang maaaring bisitahin sa lugar?', related.map(other => other.name).join(', ') + '.'],
+      ['Saan makikita ang direksiyon at mga pagsusuri ng bisita?', 'Buksan ang Google Maps sa pahinang ito at piliin ang tala para sa mismong tirahan.'],
+    ];
+const url = SITE.siteUrl + directory + place.slug + '/';
+const ogImage = place.photo && SITE.siteUrl + place.photo.url;
+const schema = {
+  '@type': 'TouristAttraction',
+  '@id': url + '#attraction',
+  url,
+  name: place.name,
+  description: copy,
+  address: { '@type': 'PostalAddress', streetAddress: address, addressCountry: 'PH' },
+  hasMap: map,
+  ...(ogImage && { image: ogImage }),
+};
+---
+<BaseLayout title={title} description={copy} lang={lang} gardenPage={false} pageSchema={schema} ogImage={ogImage}>
+  <article class="section-padding">
+    <div class="container-page max-w-3xl">
+      <nav class="mb-6 text-sm" aria-label={labels.directory}>
+        <a class="text-pine-700 underline" href={`/${lang}/`}>Baguio Botanical Garden</a>
+        <span aria-hidden="true"> / </span>
+        <a class="text-pine-700 underline" href={directory}>{labels.directory}</a>
+      </nav>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-pine-950 tracking-tight">{place.name}</h1>
+      <p class="mt-3 text-cold-600">{address}</p>
+      {place.rating && <p class="mt-3 text-sm font-semibold"><a href="#reviews">{place.rating.value} ({place.rating.count})</a></p>}
+      <a class="mt-4 inline-block font-semibold text-pine-700 underline" href={map}>{labels.map}</a>
+      {place.photo && (
+        <figure class="mt-6">
+          <img class="block w-full rounded-2xl" src={place.photo.url} alt={`${labels.photo} — ${place.name}`} decoding="async" />
+          <figcaption class="mt-2 text-xs text-cold-600">
+            {labels.photo} · <a class="underline" href={place.photo.source}>{place.photo.credit}</a>
+          </figcaption>
+        </figure>
+      )}
+      <div class="mt-8 space-y-6">
+        <section class="card p-6">
+          <h2 class="text-xl font-bold text-pine-950">{labels.about}</h2>
+          {place.manager && <p class="mt-2"><strong>{labels.manager}</strong> · {place.manager}</p>}
+          <p class="mt-3 leading-relaxed">{copy}</p>
+        </section>
+        <section class="card p-6">
+          <h2 class="text-xl font-bold text-pine-950">{labels.basics}</h2>
+          <dl class="mt-3 space-y-3">
+            <div><dt class="font-semibold">{labels.address}</dt><dd>{address}</dd></div>
+            <div><dt class="font-semibold">{labels.area}</dt><dd>{area}</dd></div>
+            {place.hours && <div><dt class="font-semibold">{labels.hours}</dt><dd>{place.hours[locale]}</dd></div>}
+            {place.fee && <div><dt class="font-semibold">{labels.fee}</dt><dd>{place.fee[locale]}</dd></div>}
+          </dl>
+          <p class="mt-4"><a class="underline text-pine-700" href={place.source}>{labels.source}</a></p>
+        </section>
+        <section class="card p-6">
+          <h2 class="text-xl font-bold text-pine-950">{labels.transport}</h2>
+          <p class="mt-3 leading-relaxed">{access} {durationNote}</p>
+          <a class="mt-3 inline-block underline text-pine-700" href={directions}>{isEn ? 'Directions from the Botanical Garden' : 'Direksiyon mula sa Botanical Garden'}</a>
+        </section>
+        <section class="card p-6">
+          <h2 class="text-xl font-bold text-pine-950">{isEn ? 'Where to take photos' : 'Saan kukuha ng larawan'}</h2>
+          <p class="mt-3 leading-relaxed">{place.photoTip[locale]}</p>
+        </section>
+        <section class="card p-6" id="reviews">
+          <h2 class="text-xl font-bold text-pine-950">{labels.reviews}</h2>
+          {place.rating && (
+            <p class="mt-3">
+              <strong>{place.rating.value} ({place.rating.count})</strong> ·
+              <a class="ml-1 underline text-pine-700" href={place.rating.url}>{place.rating.source}</a>
+              <span> · {isEn ? 'Snapshot consulted December 8, 2026' : 'Sangguniang tiningnan noong Disyembre 8, 2026'}</span>
+            </p>
+          )}
+          <a class="mt-3 inline-block underline text-pine-700" href={map}>{isEn ? 'Find reviews for this place on Google Maps' : 'Hanapin ang mga pagsusuri para sa lugar na ito sa Google Maps'}</a>
+        </section>
+        <section class="card p-6">
+          <h2 class="text-xl font-bold text-pine-950">{labels.faq}</h2>
+          {faqs.map(([question, answer]) => (
+            <details class="mt-4">
+              <summary class="font-semibold text-pine-950 cursor-pointer">{question}</summary>
+              <p class="mt-2 leading-relaxed">{answer}</p>
+            </details>
+          ))}
+        </section>
+        <section class="card p-6">
+          <h2 class="text-xl font-bold text-pine-950">{labels.nearby}</h2>
+          <ul class="mt-3 space-y-2">
+            {related.map(other => <li><a class="underline text-pine-700" href={`${directory}${other.slug}/`}>{other.name}</a></li>)}
+            <li><a class="underline text-pine-700" href={directory}>{labels.directory}</a></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </article>
+</BaseLayout>

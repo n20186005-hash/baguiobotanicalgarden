@@ -18,6 +18,8 @@ export interface Props {
   noindex?: boolean;
   /** When provided, a FAQPage JSON-LD graph is emitted. Reviews are never emitted. */
   faqs?: FaqItem[];
+  gardenPage?: boolean;
+  pageSchema?: Record<string, unknown>;
 }
 
 const {
@@ -30,6 +32,8 @@ const {
   canonical: propCanonical,
   noindex = false,
   faqs,
+  gardenPage = true,
+  pageSchema,
 } = Astro.props;
 
 const currentUrl = new URL(Astro.url);
@@ -175,7 +179,11 @@ const faqSchema = faqs?.length
     }
   : null;
 
-const graph = [attractionSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : [])];
+const graph = [
+  ...(gardenPage ? [attractionSchema, breadcrumbSchema] : []),
+  ...(pageSchema ? [pageSchema] : []),
+  ...(faqSchema ? [{ ...faqSchema, '@id': canonicalUrl + '#faq' }] : []),
+];
 ---
 
 <!DOCTYPE html>
@@ -187,12 +195,12 @@ const graph = [attractionSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] :
       ogTitle={resolvedOgTitle}
       ogDescription={resolvedOgDescription}
       ogImage={ogImageUrl}
-      ogImageAlt={`${ENTITY.fullName} in ${ENTITY.city}, ${countryName}`}
+      ogImageAlt={gardenPage ? `${ENTITY.fullName} in ${ENTITY.city}, ${countryName}` : resolvedTitle}
       canonical={canonicalUrl}
       lang={currentLang as Lang}
       noindex={noindex}
     />
-    <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })}></script>
+    {graph.length > 0 && <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replaceAll('<', '\\u003c')}></script>}
 
     <!-- Alternate hreflang tags -->
     {altLinks.map(({ code, href }) => (

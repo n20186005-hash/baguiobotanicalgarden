@@ -1,0 +1,41 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { nearbyAreas, places } from '../../../data/baguio-nearby';
+import { defaultLang, languages, type Lang } from '../../../i18n/ui';
+
+export function getStaticPaths() {
+  return Object.keys(languages).map(lang => ({ params: { lang } }));
+}
+
+const lang = (Astro.params.lang ?? defaultLang) as Lang;
+const isEn = lang === 'en';
+const title = isEn ? 'Places to visit near Baguio Botanical Garden' : 'Mga pasyalan malapit sa Baguio Botanical Garden';
+const description = isEn
+  ? 'Plan stops in eastern Baguio, the city centre, Mirador Hill, Camp John Hay, La Trinidad and Tuba.'
+  : 'Magplano ng mga hintuan sa silangang Baguio, sentro ng lungsod, Mirador Hill, Camp John Hay, La Trinidad at Tuba.';
+---
+<BaseLayout title={title} description={description} lang={lang} gardenPage={false}>
+  <div class="section-padding">
+    <div class="container-page">
+      <a class="text-sm font-semibold text-pine-700 underline" href={`/${lang}/`}>Baguio Botanical Garden</a>
+      <h1 class="section-heading mt-4">{title}</h1>
+      <p class="section-subheading">{description}</p>
+      <div class="mt-6">
+        <a class="text-pine-700 font-semibold underline" href={`/${lang}/baguio-arboretum-gallery/`}>Baguio Arboretum Gallery</a>
+      </div>
+      {Object.entries(nearbyAreas).map(([area, labels]) => (
+        <section class="mt-10">
+          <h2 class="text-xl font-bold text-pine-950 mb-4">{labels[isEn ? 0 : 1]}</h2>
+          <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {places.filter(place => place.area === area).map(place => (
+              <li class="card card-hover p-5">
+                <a class="font-bold text-pine-800 underline underline-offset-2" href={`/${lang}/nearby/${place.slug}/`}>{place.name}</a>
+                <p class="mt-2 text-sm text-cold-600">{place.address}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+  </div>
+</BaseLayout>
