@@ -1,4 +1,5 @@
 ---
+import { laTrinidadRoute, laTrinidadStops, places as nearbyGuides, placeMap } from '../../data/baguio-nearby';
 import {
   SITE, ENTITY, REVIEW_META, SOURCES,
   KEY_INFO, ATTRACTIONS, PRACTICAL_INFO, TRANSPORT_METHODS,
@@ -583,7 +584,7 @@ const breadcrumbItems = [
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-4xl mx-auto">
         {NEARBY.map((place) => (
           <a
-            href={SITE.mapsUrl}
+            href={placeMap(place.nameEn, 'Baguio City, Philippines')}
             target="_blank"
             rel="noopener noreferrer"
             class="card card-hover p-5 flex items-center gap-4 group"
@@ -606,10 +607,23 @@ const breadcrumbItems = [
     </div>
   </section>
 
-  <section class="container-page pb-8">
-    <a class="inline-flex font-semibold text-pine-700 underline underline-offset-2" href={`/${currentLang}/nearby/`}>
-      {isEn ? 'Explore nearby places' : 'Tuklasin ang mga kalapit na pasyalan'}
-    </a>
+  <section class="section-padding bg-pine-50" aria-labelledby="la-trinidad-nearby">
+    <div class="container-page">
+      <h2 id="la-trinidad-nearby" class="section-heading">{isEn ? 'Explore nearby La Trinidad' : 'Mga pasyalan sa kalapit na La Trinidad'}</h2>
+      <div class="mt-5 grid gap-4 sm:grid-cols-3">
+        {nearbyGuides.filter(place => laTrinidadStops.includes(place.slug)).map(place => (
+          <a class="card card-hover p-5 font-semibold text-pine-900 underline underline-offset-2" href={`/${currentLang}/nearby/${place.slug}/`}>{place.name}</a>
+        ))}
+      </div>
+      <div class="mt-5 flex flex-wrap gap-x-6 gap-y-3">
+        <a class="font-semibold text-pine-700 underline underline-offset-2" href={`/${currentLang}/nearby/${laTrinidadRoute}/`}>
+          {isEn ? 'La Trinidad half-day itinerary' : 'Kalahating araw na ruta sa La Trinidad'}
+        </a>
+        <a class="font-semibold text-pine-700 underline underline-offset-2" href={`/${currentLang}/nearby/`}>
+          {isEn ? 'Explore nearby places' : 'Tuklasin ang mga kalapit na pasyalan'}
+        </a>
+      </div>
+    </div>
   </section>
 
   <!-- ======= BAGUIO ARBORETUM GALLERY — INTERNAL LINK ======= -->

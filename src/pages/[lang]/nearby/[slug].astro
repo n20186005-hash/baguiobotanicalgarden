@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { laTrinidadDetails } from '../../../data/la-trinidad-details';
 import { SITE } from '../../../consts';
 import { laTrinidadRoute, laTrinidadStops, mapQuery, nearbyAreas, placeMap, places, type NearbyPlace } from '../../../data/baguio-nearby';
 import { languages, type Lang } from '../../../i18n/ui';
@@ -21,6 +22,7 @@ const map = place.mapQuery
   ? 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(query)
   : placeMap(place.name, place.address);
 const copy = place.copy[locale];
+const guide = laTrinidadDetails[place.slug];
 const directions = 'https://www.google.com/maps/dir/?api=1&origin=' +
   encodeURIComponent('Baguio Botanical Garden, Leonard Wood Road, Baguio City') +
   '&destination=' + encodeURIComponent(query);
@@ -75,6 +77,7 @@ const schema = {
         <a class="text-pine-700 underline" href={directory}>{labels.directory}</a>
       </nav>
       <h1 class="text-3xl sm:text-4xl font-extrabold text-pine-950 tracking-tight">{place.name}</h1>
+      {guide && <p class="mt-3 leading-relaxed text-cold-700">{copy}</p>}
       <p class="mt-3 text-cold-600">{address}</p>
       {place.rating && <p class="mt-3 text-sm font-semibold"><a href="#reviews">{place.rating.value} ({place.rating.count})</a></p>}
       <a class="mt-4 inline-block font-semibold text-pine-700 underline" href={map}>{labels.map}</a>
@@ -88,10 +91,10 @@ const schema = {
       )}
       <div class="mt-8 space-y-6">
         <section class="card p-6">
-          <h2 class="text-xl font-bold text-pine-950">{labels.about}</h2>
+          <h2 class="text-xl font-bold text-pine-950">{guide ? (isEn ? `About ${place.name}` : `Tungkol sa ${place.name}`) : labels.about}</h2>
           {place.visit && <p class="mt-2 leading-relaxed">{place.visit.about[locale]}</p>}
           {place.manager && !place.visit && <p class="mt-2"><strong>{labels.manager}</strong> · {place.manager}</p>}
-          <p class="mt-3 leading-relaxed">{copy}</p>
+          {!guide && <p class="mt-3 leading-relaxed">{copy}</p>}
         </section>
         <section class="card p-6">
           <h2 class="text-xl font-bold text-pine-950">{labels.basics}</h2>
@@ -109,9 +112,15 @@ const schema = {
         </section>
         <section class="card p-6">
           <h2 class="text-xl font-bold text-pine-950">{labels.transport}</h2>
-          <p class="mt-3 leading-relaxed">{place.visit?.entry[locale] ?? access} {durationNote}</p>
-          <a class="mt-3 inline-block underline text-pine-700" href={directions}>{isEn ? 'Directions from the Botanical Garden' : 'Direksiyon mula sa Botanical Garden'}</a>
+          <p class="mt-3 leading-relaxed">{place.visit?.entry[locale] ?? access} {!guide && durationNote}</p>
+          <a class="mt-3 inline-block underline text-pine-700" href={directions}>{isEn ? `Directions to ${place.name}` : `Direksiyon papuntang ${place.name}`}</a>
         </section>
+        {guide?.sections.map(([heading, description]) => (
+          <section class="card p-6">
+            <h2 class="text-xl font-bold text-pine-950">{heading[locale]}</h2>
+            <p class="mt-3 leading-relaxed">{description[locale]}</p>
+          </section>
+        ))}
         {place.visit && (
           <section class="card p-6">
             <h2 class="text-xl font-bold text-pine-950">{isEn ? 'Walking route' : 'Ruta ng paglalakad'}</h2>
@@ -123,6 +132,14 @@ const schema = {
         <section class="card p-6">
           <h2 class="text-xl font-bold text-pine-950">{isEn ? 'Where to take photos' : 'Saan kukuha ng larawan'}</h2>
           <p class="mt-3 leading-relaxed">{place.photoTip[locale]}</p>
+          {guide && (
+            <figure class="mt-4">
+              <img class="w-full rounded-xl" src={guide.photo.url} alt={guide.photo.caption[locale]} loading="lazy" decoding="async" />
+              <figcaption class="mt-2 text-xs text-cold-600">
+                {guide.photo.caption[locale]} · <a class="underline" href={guide.photo.source}>{guide.photo.credit}</a>
+              </figcaption>
+            </figure>
+          )}
         </section>
         <section class="card p-6" id="reviews">
           <h2 class="text-xl font-bold text-pine-950">{labels.reviews}</h2>
@@ -137,7 +154,7 @@ const schema = {
         </section>
         <section class="card p-6">
           <h2 class="text-xl font-bold text-pine-950">{labels.faq}</h2>
-          {faqs.map(([question, answer]) => (
+          {[...faqs, ...(guide?.faq.map(([question, answer]) => [question[locale], answer[locale]]) ?? [])].map(([question, answer]) => (
             <details class="mt-4">
               <summary class="font-semibold text-pine-950 cursor-pointer">{question}</summary>
               <p class="mt-2 leading-relaxed">{answer}</p>
