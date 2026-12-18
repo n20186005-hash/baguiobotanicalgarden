@@ -32,7 +32,7 @@ export const SITE = {
   heroImage: '/gallery/baguio-botanical-garden-1.jpg',
 } as const;
 
-export const GA4 = 'G-YJTNXGWZNY';
+export const GA4 = 'G-HXM22WWPKP';
 
 // --------------- Single-attraction entity binding ---------------
 // Filled from the SEO entity variable table (see README / project brief).
