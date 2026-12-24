@@ -93,7 +93,7 @@ export const ui = {
     footer_privacy: 'Patakaran sa Privacy',
     footer_terms: 'Mga Tuntunin ng Serbisyo',
     footer_cookie: 'Mga kagustuhan sa cookie',
-    footer_disclaimer_line1: 'Isang independiyenteng, hindi pangkomersyal na proyektong pang-impormasyon para sa mga turista.',
+    footer_disclaimer_line1: 'Isang independiyenteng proyektong pang-impormasyon para sa mga turista.',
     footer_disclaimer_line2: 'Ang impormasyon ay sinuri at inihambing sa mga pampublikong sanggunian mula sa Baguio City Tourism Office, DOT-CAR, at opisyal na website ng Lungsod ng Baguio.',
     footer_copyright: '© {year} Baguio Botanical Garden Gabay. Lahat ng karapatan ay nakalaan.',
     // Legal
@@ -183,7 +183,7 @@ export const ui = {
     footer_privacy: 'Privacy Policy',
     footer_terms: 'Terms of Service',
     footer_cookie: 'Cookie Settings',
-    footer_disclaimer_line1: 'An independent, non-commercial tourist information project.',
+    footer_disclaimer_line1: 'An independent tourist information project.',
     footer_disclaimer_line2: 'Information has been verified and cross-referenced with public sources from the Baguio City Tourism Office, DOT-CAR, and the official Baguio City website.',
     footer_copyright: '© {year} Baguio Botanical Garden Guide. All rights reserved.',
     // Legal

@@ -1300,14 +1300,14 @@ export const LEGENDS: Story[] = [
 // --------------- Disclaimer ---------------
 
 export const DISCLAIMER_FIL = [
-  'Ang website na ito ay isang independiyenteng, hindi pangkomersyal na proyektong pang-impormasyon para sa mga turista. Wala itong kaugnayan sa anumang ahensya ng gobyerno o opisyal na organisasyon.',
+  'Ang website na ito ay isang independiyenteng proyektong pang-impormasyon para sa mga turista. Wala itong kaugnayan sa anumang ahensya ng gobyerno o opisyal na organisasyon.',
   'Ang mga impormasyon tungkol sa atraksyon ay sinuri at inihambing sa mga pampublikong sanggunian mula sa Baguio City Tourism Office, Department of Tourism (DOT) — Cordillera Administrative Region, at opisyal na website ng Lungsod ng Baguio. Walang anumang komersyal na rekomendasyon.',
   'Ang lahat ng mga larawang ipinapakita sa website na ito ay pag-aari ng kani-kanilang orihinal na photographer. Ang karapatang-ari at copyright ay nananatili sa mga lumikha ng larawan.',
   'Ang rating at bilang ng review ay nagmula sa aggregate rating ng mga gumagamit ng Google Maps, na na-sync noong Oktubre 2026. Ang karapatang-ari ay nananatili sa orihinal na may-akda at sa Google Maps; ipinapakita lamang ang aggregate rating sa pahina at hindi isinama sa structured data ng site.',
 ];
 
 export const DISCLAIMER_EN = [
-  'This website is an independent, non-commercial tourist information project. It is not affiliated with any government agency or official organization.',
+  'This website is an independent tourist information project. It is not affiliated with any government agency or official organization.',
   'Attraction information has been verified and cross-referenced with public sources from the Baguio City Tourism Office, the Department of Tourism (DOT) — Cordillera Administrative Region, and the official Baguio City website. No commercial recommendations are included.',
   'All images displayed on this website are the property of their respective original photographers. Rights and copyright remain with the image creators.',
   'The rating and review count come from the aggregate Google Maps user rating, synced October 2026. Copyright remains with the original authors and Google Maps; only the aggregate rating is shown on the page and is not included in this site\'s structured data.',

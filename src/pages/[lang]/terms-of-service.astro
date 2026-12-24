@@ -22,7 +22,7 @@ const enContent = {
   sections: [
     {
       heading: '1. Purpose of the Website',
-      body: 'This Website is an independent, non-commercial tourist information project. It is not affiliated with, endorsed by, or connected to any government agency, official tourism organization, or commercial entity. The content is provided for informational and educational purposes only.',
+      body: 'This Website is an independent tourist information project. It is not affiliated with, endorsed by, or connected to any government agency, official tourism organization, or commercial entity. The content is provided for informational and educational purposes only.',
     },
     {
       heading: '2. Accuracy of Information',
@@ -30,7 +30,7 @@ const enContent = {
     },
     {
       heading: '3. No Commercial Recommendations',
-      body: 'This Website does not endorse, recommend, or promote any specific business, service, product, or commercial entity. References to types of services (e.g., "restaurants," "hotels," "taxi services") are neutral and non-commercial descriptions of available amenities in the area. We do not accept payment, sponsorship, or advertising from businesses.',
+      body: 'This Website does not endorse, recommend, or promote any specific business, service, product, or commercial entity. References to types of services (e.g., "restaurants," "hotels," "taxi services") are neutral and non-commercial descriptions of available amenities in the area.',
     },
     {
       heading: '4. Image Copyright',
@@ -66,7 +66,7 @@ const filContent = {
   sections: [
     {
       heading: '1. Layunin ng Website',
-      body: 'Ang Website na ito ay isang independiyenteng at hindi pangkomersyal na proyektong pang-impormasyon para sa mga turista. Hindi ito kaakibat, ineendorso, o konektado sa anumang ahensya ng gobyerno, opisyal na organisasyon ng turismo, o komersyal na entidad. Ang nilalaman ay ibinibigay para sa impormasyonal at pang-edukasyon na layunin lamang.',
+      body: 'Ang Website na ito ay isang independiyenteng proyektong pang-impormasyon para sa mga turista. Hindi ito kaakibat, ineendorso, o konektado sa anumang ahensya ng gobyerno, opisyal na organisasyon ng turismo, o komersyal na entidad. Ang nilalaman ay ibinibigay para sa impormasyonal at pang-edukasyon na layunin lamang.',
     },
     {
       heading: '2. Katumpakan ng Impormasyon',
@@ -74,7 +74,7 @@ const filContent = {
     },
     {
       heading: '3. Walang Komersyal na Rekomendasyon',
-      body: 'Ang Website na ito ay hindi nag-eendorso, nagrerekomenda, o nagpo-promote ng anumang partikular na negosyo, serbisyo, produkto, o komersyal na entidad. Ang mga sanggunian sa mga uri ng serbisyo (hal., "restawran," "otel," "serbisyo ng taxi") ay neutral at hindi pangkomersyal na paglalarawan ng mga available na amenidad sa lugar. Hindi kami tumatanggap ng bayad, sponsorship, o advertising mula sa mga negosyo.',
+      body: 'Ang Website na ito ay hindi nag-eendorso, nagrerekomenda, o nagpo-promote ng anumang partikular na negosyo, serbisyo, produkto, o komersyal na entidad. Ang mga sanggunian sa mga uri ng serbisyo (hal., "restawran," "otel," "serbisyo ng taxi") ay neutral at hindi pangkomersyal na paglalarawan ng mga available na amenidad sa lugar.',
     },
     {
       heading: '4. Copyright ng Larawan',
@@ -108,7 +108,7 @@ const content = currentLang === 'en' ? enContent : filContent;
 
 <BaseLayout
   title={currentLang === 'en' ? 'Terms of Service — Baguio Botanical Garden Guide' : 'Mga Tuntunin ng Serbisyo — Baguio Botanical Garden Gabay'}
-  description={currentLang === 'en' ? 'Terms of Service for Baguio Botanical Garden Guide — an independent, non-commercial tourist information project.' : 'Mga Tuntunin ng Serbisyo para sa Baguio Botanical Garden Gabay — isang independiyenteng, hindi pangkomersyal na proyektong pang-impormasyon para sa mga turista.'}
+  description={currentLang === 'en' ? 'Terms of Service for Baguio Botanical Garden Guide — an independent tourist information project.' : 'Mga Tuntunin ng Serbisyo para sa Baguio Botanical Garden Gabay — isang independiyenteng proyektong pang-impormasyon para sa mga turista.'}
   lang={currentLang}
   noindex={true}
 >
